@@ -5,7 +5,7 @@ export const authors: Author[] = [
   {
     id: "editorial-team",
     slug: "editorial-team",
-    names: { en: "Editorial team", ar: "فريق التحرير", de: "Redaktion", fr: "Équipe éditoriale", es: "Equipo editorial", it: "Redazione", zh: "编辑团队" },
+    names: { en: "Editorial team", ar: "فريق التحرير", de: "Redaktion", fr: "Équipe éditoriale", es: "Equipo editorial", it: "Redazione", zh: "编辑团队" , hi: "संपादकीय टीम", pt: "Equipe editorial", ru: "Редакционная команда", bn: "সম্পাদকীয় দল", id: "Tim redaksi"},
     bio: {
       en: "The editorial team drafts pages from published scholarship. Pages stay marked as drafts until their claims have been checked against sources and reviewed by a person.",
       ar: "يعدّ فريق التحرير الصفحات استنادًا إلى الدراسات المنشورة. تبقى الصفحات مصنفة كمسودات حتى يُتحقق من معلوماتها مقابل المصادر وتراجعها جهة بشرية.",

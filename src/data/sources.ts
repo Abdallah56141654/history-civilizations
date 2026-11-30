@@ -10,6 +10,17 @@ export const sources: Source[] = [
   { id: "src-roth-laws", citation: "Roth, Martha T. Law Collections from Mesopotamia and Asia Minor. 2nd ed. Scholars Press, 1997." },
   { id: "src-walker-cuneiform", citation: "Walker, C. B. F. Cuneiform. British Museum Press, 1987." },
   { id: "src-cartledge-greece", citation: "Cartledge, Paul. Ancient Greece: A History in Eleven Cities. Oxford University Press, 2009." },
+
+// Real, published works listed as recommended reading. Claims on pages are NOT yet checked against them
+// page by page; that happens in the "source verification" step before a page is marked `reviewed`.
+export const sources: Source[] = [
+  { id: "src-shaw-egypt", citation: "Shaw, Ian (ed.). The Oxford History of Ancient Egypt. Oxford University Press, 2000." },
+  { id: "src-wilkinson-egypt", citation: "Wilkinson, Toby. The Rise and Fall of Ancient Egypt. Bloomsbury, 2010." },
+  { id: "src-beard-spqr", citation: "Beard, Mary. SPQR: A History of Ancient Rome. Profile Books, 2015." },
+  { id: "src-kuhrt-ane", citation: "Kuhrt, Amélie. The Ancient Near East c. 3000–330 BC. Routledge, 1995." },
+  { id: "src-roth-laws", citation: "Roth, Martha T. Law Collections from Mesopotamia and Asia Minor. 2nd ed. Scholars Press, 1997." },
+  { id: "src-walker-cuneiform", citation: "Walker, C. B. F. Cuneiform. British Museum Press, 1987." },
+  { id: "src-cartledge-greece", citation: "Cartledge, Paul. Ancient Greece: A History in Eleven Cities. Oxford University Press, 2009." },
   { id: "src-briant-persia", citation: "Briant, Pierre. From Cyrus to Alexander: A History of the Persian Empire. Eisenbrauns, 2002." },
   { id: "src-coe-maya", citation: "Coe, Michael D., and Stephen Houston. The Maya. 9th ed. Thames & Hudson, 2015." },
   { id: "src-coe-code", citation: "Coe, Michael D. Breaking the Maya Code. 3rd ed. Thames & Hudson, 2012." },
@@ -99,4 +110,16 @@ export const sources: Source[] = [
   { id: "src-ascher-quipu", citation: "Ascher, Marcia, and Robert Ascher. Code of the Quipu: A Study in Media, Mathematics, and Culture. University of Michigan Press, 1981." },
   { id: "src-peters-mecca", citation: "Peters, F. E. Mecca: A Literary History of the Muslim Holy Land. Princeton University Press, 1994." },
   { id: "src-bingham-machu", citation: "Bingham, Hiram. Lost City of the Incas: The Story of Machu Picchu and Its Builders. Duell, Sloan and Pearce, 1948." },
+  // Third content wave (2026-11-30)
+  { id: "src-kramer-sumerians", citation: "Kramer, Samuel Noah. The Sumerians: Their History, Culture, and Character. University of Chicago Press, 1963." },
+  { id: "src-liverani-akkad", citation: "Liverani, Mario (ed.). Akkad: The First World Empire. Sargon, 1993." },
+  { id: "src-saggs-assyria", citation: "Saggs, H. W. F. The Might That Was Assyria. Sidgwick & Jackson, 1984." },
+  { id: "src-curtis-parthians", citation: "Curtis, Vesta Sarkhosh, and Sarah Stewart (eds.). The Age of the Parthians. I.B.Tauris, 2007." },
+  { id: "src-daryaee-sasanian", citation: "Daryaee, Touraj. Sasanian Persia: The Rise and Fall of an Empire. I.B.Tauris, 2009." },
+  { id: "src-kennedy-caliphates", citation: "Kennedy, Hugh. The Prophet and the Age of the Caliphates: The Islamic Near East from the Sixth to the Eleventh Century. 3rd ed. Routledge, 2016." },
+  { id: "src-brett-fatimids", citation: "Brett, Michael. The Rise of the Fatimids: The World of the Mediterranean and the Middle East in the Fourth Century of the Hijra, Tenth Century CE. Brill, 2001." },
+  { id: "src-irwin-mamluks", citation: "Irwin, Robert. The Middle East in the Middle Ages: The Early Mamluk Sultanate, 1250–1382. Croom Helm, 1986." },
+  { id: "src-kuhn-song", citation: "Kuhn, Dieter. The Age of Confucian Rule: The Song Transformation of China. Belknap Press of Harvard University Press, 2009." },
+  { id: "src-jackson-delhi", citation: "Jackson, Peter. The Delhi Sultanate: A Political and Military History. Cambridge University Press, 1999." },
+  { id: "src-stein-vijayanagara", citation: "Stein, Burton. Vijayanagara. Cambridge University Press, 1989." },
 ];

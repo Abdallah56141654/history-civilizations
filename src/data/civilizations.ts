@@ -16,6 +16,23 @@ const baseCivilizations: Civilization[] = [
       ar: "حضارة قامت على ضفاف النيل الأدنى وتوحدت تحت حاكم واحد نحو عام 3100 ق.م، واستمرت قرابة ثلاثة آلاف عام، وعُرفت بفراعنتها ومقابرها ومعابدها الضخمة وكتابتها الهيروغليفية.",
       de: "Eine Zivilisation am unteren Nil, die um 3100 v. Chr. unter einem Herrscher vereint wurde und etwa dreitausend Jahre bestand. Bekannt ist sie für Pharaonen, monumentale Gräber und Tempel sowie die Hieroglyphenschrift.",
     },
+
+// Seed data. Dates are approximate and conventionally cited. Every entry is `draft`:
+// summaries are short orientation text; sources and review are added in the editorial workflow
+// (research -> draft -> source verification -> human review -> publish).
+const baseCivilizations: Civilization[] = [
+  {
+    id: "civ-ancient-egypt",
+    slug: "ancient-egypt",
+    region: "africa",
+    startYear: -3100,
+    endYear: -30,
+    names: { en: "Ancient Egypt", ar: "مصر القديمة", de: "Das alte Ägypten", fr: "L'Égypte antique", es: "Antiguo Egipto", it: "Antico Egitto", zh: "古埃及" , hi: "प्राचीन मिस्र", pt: "Antigo Egito", ru: "Древний Египет", bn: "প্রাচীন মিশর", id: "Mesir Kuno"},
+    summary: {
+      en: "A civilization along the lower Nile that was unified under a single ruler around 3100 BCE and lasted about three millennia, known for its pharaohs, monumental tombs and temples, and hieroglyphic writing.",
+      ar: "حضارة قامت على ضفاف النيل الأدنى وتوحدت تحت حاكم واحد نحو عام 3100 ق.م، واستمرت قرابة ثلاثة آلاف عام، وعُرفت بفراعنتها ومقابرها ومعابدها الضخمة وكتابتها الهيروغليفية.",
+      de: "Eine Zivilisation am unteren Nil, die um 3100 v. Chr. unter einem Herrscher vereint wurde und etwa dreitausend Jahre bestand. Bekannt ist sie für Pharaonen, monumentale Gräber und Tempel sowie die Hieroglyphenschrift.",
+    },
     keywords: ["egypt", "مصر", "ägypten", "égypte", "egipto", "egitto", "埃及", "pharaoh", "pharaohs", "فرعون", "الفراعنة", "فراعنة", "pyramids", "الاهرامات", "الأهرامات", "nile", "النيل", "hieroglyphs", "هيروغليفية", "kemet", "cleopatra", "كليوباترا"],
     status: "reviewed",
     sourceIds: ["src-shaw-egypt", "src-wilkinson-egypt"],
@@ -104,8 +121,9 @@ const baseCivilizations: Civilization[] = [
 
 import { extraCivilizations } from "./civilizations-extra.ts";
 import { moreCivilizations } from "./civilizations-more.ts";
+import { wave3Civilizations } from "./civilizations-wave3.ts";
 // Normalise: records without sources get an empty list so every page can rely on `sourceIds` being an array.
-export const civilizations: Civilization[] = [...baseCivilizations, ...extraCivilizations, ...moreCivilizations].map((c) => ({ ...c, sourceIds: c.sourceIds ?? [] }));
+export const civilizations: Civilization[] = [...baseCivilizations, ...extraCivilizations, ...moreCivilizations, ...wave3Civilizations].map((c) => ({ ...c, sourceIds: c.sourceIds ?? [] }));
 
 export const regionKeys = ["africa", "middleEast", "europe", "asia", "americas"] as const;
 

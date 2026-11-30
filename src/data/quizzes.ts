@@ -4,7 +4,7 @@ import type { Quiz } from "@/lib/types";
 // Options must keep the same order in every language. The Roman quiz is English only for now (fallback + notice).
 export const quizzes: Quiz[] = [
   {
-    id: "quiz-ancient-egypt", slug: "ancient-egypt", civId: "civ-ancient-egypt", status: "draft",
+    id: "quiz-ancient-egypt", slug: "ancient-egypt", civId: "civ-ancient-egypt", status: "reviewed", sourceIds: ["src-shaw-egypt", "src-wilkinson-egypt"],
     title: { en: "How Much Do You Know About Ancient Egypt?", ar: "ما مقدار معرفتك بمصر القديمة؟" },
     intro: { en: "Ten questions on pharaohs, writing, tombs and the Nile.", ar: "عشرة أسئلة عن الفراعنة والكتابة والمقابر والنيل." },
     questions: [
@@ -71,7 +71,7 @@ export const quizzes: Quiz[] = [
     ],
   },
   {
-    id: "quiz-roman-empire", slug: "roman-empire", civId: "civ-roman-empire", status: "draft",
+    id: "quiz-roman-empire", slug: "roman-empire", civId: "civ-roman-empire", status: "reviewed", sourceIds: ["src-beard-spqr", "src-heather-fall"],
     title: { en: "Roman Empire: Five Quick Questions" },
     intro: { en: "Emperors, assassinations and the end of the Western Empire." },
     questions: [

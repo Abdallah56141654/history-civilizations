@@ -5,7 +5,7 @@ import { join, posix } from "node:path";
 
 const OUT = process.argv[2] || "out";
 const BASE = (process.env.NEXT_PUBLIC_BASE_PATH || "").replace(/\/$/, "");
-const LANGS = ["en", "ar", "de", "fr", "es", "it", "zh"];
+const LANGS = ["en", "ar", "de", "fr", "es", "it", "zh", "hi", "pt", "ru", "bn", "id"];
 const errors = [];
 const err = (file, m) => errors.push(`${file}: ${m}`);
 
@@ -45,7 +45,7 @@ for (const f of pages) {
   if (!tag(/<meta name="description" content="([^"]+)"/)) err(r, "missing meta description");
   if (!html.includes('rel="canonical"')) err(r, "missing canonical link");
   const hrefLangs = [...html.matchAll(/<link rel="alternate" hrefLang="([^"]+)"/g)].map((m) => m[1]);
-  if (hrefLangs.length < LANGS.length + 1) err(r, `expected ${LANGS.length + 1} hreflang links (7 languages + x-default), found ${hrefLangs.length}`);
+  if (hrefLangs.length < LANGS.length + 1) err(r, `expected ${LANGS.length + 1} hreflang links (12 languages + x-default), found ${hrefLangs.length}`);
   if (!/<html[^>]*\blang="/.test(html)) err(r, "<html> has no lang attribute");
   if (lang === "ar" && !/<html[^>]*\bdir="rtl"/.test(html)) err(r, "Arabic page is not dir=rtl");
   const h1 = (html.match(/<h1[\s>]/g) || []).length;

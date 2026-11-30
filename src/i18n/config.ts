@@ -1,6 +1,6 @@
 // Single source of truth for supported languages.
 // To add a language: add it here, add src/i18n/dictionaries/<code>.json, register it in get-dictionary.ts.
-export const LANGS = ["en", "ar", "de", "fr", "es", "it", "zh"] as const;
+export const LANGS = ["en", "ar", "de", "fr", "es", "it", "zh", "hi", "pt", "ru", "bn", "id"] as const;
 export type Lang = (typeof LANGS)[number];
 export const DEFAULT_LANG: Lang = "en";
 
@@ -12,6 +12,11 @@ export const LANG_META: Record<Lang, { label: string; dir: "ltr" | "rtl"; hrefla
   es: { label: "Español", dir: "ltr", hreflang: "es", htmlLang: "es" },
   it: { label: "Italiano", dir: "ltr", hreflang: "it", htmlLang: "it" },
   zh: { label: "中文", dir: "ltr", hreflang: "zh-Hans", htmlLang: "zh-Hans" },
+  hi: { label: "हिन्दी", dir: "ltr", hreflang: "hi", htmlLang: "hi" },
+  pt: { label: "Português", dir: "ltr", hreflang: "pt", htmlLang: "pt" },
+  ru: { label: "Русский", dir: "ltr", hreflang: "ru", htmlLang: "ru" },
+  bn: { label: "বাংলা", dir: "ltr", hreflang: "bn", htmlLang: "bn" },
+  id: { label: "Indonesia", dir: "ltr", hreflang: "id", htmlLang: "id" },
 };
 
 export function isLang(value: string): value is Lang {

@@ -192,4 +192,17 @@ export const sources: Source[] = [
   { id: "src-beach-shona", citation: "Beach, D. N. The Shona and Zimbabwe, 900-1850: An Outline of Shona History. Mambo Press, 1980." },
   { id: "src-last-sokoto", citation: "Last, Murray. The Sokoto Caliphate. Longman, 1967." },
   { id: "src-kiwanuka-buganda", citation: "Kiwanuka, M. S. M. A History of Buganda: From the Foundation of the Kingdom to 1900. Longman, 1971." },
+
+  { id: "src-zimansky-urartu", citation: "Zimansky, Paul E. Ecology and Empire: The Structure of the Urartian State. Oriental Institute of the University of Chicago, 1985." },
+  { id: "src-potts-elam", citation: "Potts, D. T. The Archaeology of Elam: Formation and Transformation of an Ancient Iranian State. Cambridge University Press, 1999." },
+  { id: "src-tarn-bactria", citation: "Tarn, W. W. The Greeks in Bactria and India. Cambridge University Press, 1938." },
+  { id: "src-twitchett-franke-alien", citation: "Twitchett, Denis, and Herbert Franke (eds.). The Cambridge History of China, Volume 6: Alien Regimes and Border States, 907-1368. Cambridge University Press, 1994." },
+  { id: "src-dunnell-tangut", citation: "Dunnell, Ruth W. The Great State of White and High: Buddhism and State Formation in Eleventh-Century Xia. University of Hawai'i Press, 1996." },
+  { id: "src-reid-aceh", citation: "Reid, Anthony. The Contest for North Sumatra: Atjeh, the Netherlands and Britain, 1858-1898. Oxford University Press, 1969." },
+  { id: "src-ricklefs-java", citation: "Ricklefs, M. C. A History of Modern Indonesia since c. 1200. 3rd ed. Palgrave, 2001." },
+  { id: "src-brown-madagascar", citation: "Brown, Mervyn. A History of Madagascar. Damien Tunnacliffe, 1995." },
+  { id: "src-morris-spears", citation: "Morris, Donald R. The Washing of the Spears: A History of the Rise of the Zulu Nation under Shaka and Its Fall in the Zulu War of 1879. Simon and Schuster, 1965." },
+  { id: "src-fahmy-mehmet-ali", citation: "Fahmy, Khaled. All the Pasha's Men: Mehmed Ali, His Army and the Making of Modern Egypt. Cambridge University Press, 1997." },
+  { id: "src-holt-mahdist", citation: "Holt, P. M. The Mahdist State in the Sudan, 1881-1898: A Study of Its Origins, Development, and Overthrow. Clarendon Press, 1958." },
+  { id: "src-sheriff-zanzibar", citation: "Sheriff, Abdul. Slaves, Spices and Ivory in Zanzibar: Integration of an East African Commercial Empire into the World Economy, 1770-1873. James Currey, 1987." },
 ];

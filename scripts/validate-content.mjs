@@ -14,7 +14,7 @@ import { authors } from "../src/data/authors.ts";
 import { sources } from "../src/data/sources.ts";
 import { profiles } from "../src/data/profiles.ts";
 
-const LANGS = ["en", "ar", "de", "fr", "es", "it", "zh"];
+const LANGS = ["en", "ar", "de", "fr", "es", "it", "zh", "hi", "pt", "ru", "bn", "id"];
 const errors = [];
 const warnings = [];
 const err = (m) => errors.push(m);

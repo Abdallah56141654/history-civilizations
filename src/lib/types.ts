@@ -121,6 +121,8 @@ export interface Quiz {
   slug: string;
   civId: string;
   status: ReviewStatus;
+  /** Sources backing the facts in the questions. Required before status "reviewed". */
+  sourceIds?: string[];
   title: Localized;
   intro: Localized;
   questions: QuizQuestion[];

@@ -112,8 +112,9 @@ import { wave7Civilizations } from "./civilizations-wave7.ts";
 import { wave8Civilizations } from "./civilizations-wave8.ts";
 import { wave9Civilizations } from "./civilizations-wave9.ts";
 import { wave10Civilizations } from "./civilizations-wave10.ts";
+import { wave11Civilizations } from "./civilizations-wave11.ts";
 // Normalise: records without sources get an empty list so every page can rely on `sourceIds` being an array.
-export const civilizations: Civilization[] = [...baseCivilizations, ...extraCivilizations, ...moreCivilizations, ...wave3Civilizations, ...wave4Civilizations, ...wave5Civilizations, ...wave6Civilizations, ...wave7Civilizations, ...wave8Civilizations, ...wave9Civilizations, ...wave10Civilizations].map((c) => ({ ...c, sourceIds: c.sourceIds ?? [] }));
+export const civilizations: Civilization[] = [...baseCivilizations, ...extraCivilizations, ...moreCivilizations, ...wave3Civilizations, ...wave4Civilizations, ...wave5Civilizations, ...wave6Civilizations, ...wave7Civilizations, ...wave8Civilizations, ...wave9Civilizations, ...wave10Civilizations, ...wave11Civilizations].map((c) => ({ ...c, sourceIds: c.sourceIds ?? [] }));
 
 export const regionKeys = ["africa", "middleEast", "europe", "asia", "americas"] as const;
 

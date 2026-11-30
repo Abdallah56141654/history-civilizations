@@ -1,0 +1,410 @@
+{
+  "site": {
+    "name": "Historica",
+    "tagline": "Ensiklopedia digital sejarah manusia"
+  },
+  "skip": "Langsung ke konten",
+  "nav": {
+    "home": "Beranda",
+    "civilizations": "Peradaban",
+    "search": "Cari",
+    "about": "Tentang",
+    "menu": "Menu",
+    "primary": "Navigasi utama",
+    "people": "Tokoh",
+    "events": "Peristiwa",
+    "places": "Tempat",
+    "articles": "Artikel",
+    "timeline": "Lini masa",
+    "map": "Peta",
+    "quizzes": "Kuis",
+    "compare": "Bandingkan",
+    "onThisDay": "Hari Ini",
+    "more": "Lainnya",
+    "mysteries": "Misteri",
+    "archaeology": "Arkeologi",
+    "technology": "Teknologi kuno",
+    "familyTrees": "Silsilah keluarga"
+  },
+  "theme": {
+    "toggle": "Beralih antara mode terang dan gelap"
+  },
+  "lang": {
+    "label": "Bahasa"
+  },
+  "hero": {
+    "title": "Temukan Kisah-Kisah yang Membentuk Peradaban Manusia",
+    "subtitle": "Jelajahi peradaban, kekaisaran, tokoh sejarah, penemuan arkeologi, teknologi kuno, dan misteri masa lalu.",
+    "placeholder": "Cari sejarah, peradaban, tokoh, tempat...",
+    "button": "Cari"
+  },
+  "home": {
+    "featured": "Jelajahi peradaban",
+    "viewAll": "Lihat semua peradaban",
+    "regions": "Jelajahi dunia",
+    "chronologyTitle": "Peradaban sepanjang masa",
+    "chronologyIntro": "Setiap batang menunjukkan perkiraan masa hidup sebuah peradaban. Pilih salah satu untuk membuka halamannya.",
+    "openTimeline": "Buka lini masa interaktif",
+    "openMap": "Buka peta"
+  },
+  "civ": {
+    "title": "Peradaban",
+    "intro": "Dari kota-kota pertama di Mesopotamia hingga kekaisaran di Amerika. Saring menurut wilayah untuk menjelajah.",
+    "allRegions": "Semua wilayah",
+    "period": "Periode",
+    "region": "Wilayah",
+    "notTranslated": "Halaman ini belum diterjemahkan ke bahasa Anda. Teks bahasa Inggris ditampilkan.",
+    "reviewDraft": "Status: draf. Sumber dan pemeriksaan fakta masih ditambahkan sebelum halaman ini diterbitkan sebagai terverifikasi.",
+    "back": "Semua peradaban",
+    "count": "{n} peradaban"
+  },
+  "search": {
+    "title": "Pencarian",
+    "placeholder": "Cari sejarah, peradaban, tokoh, tempat...",
+    "button": "Cari",
+    "results": "{n} hasil untuk “{q}”",
+    "none": "Tidak ada hasil untuk “{q}”. Periksa ejaan atau coba istilah yang lebih umum, misalnya nama peradaban atau wilayah.",
+    "hint": "Ketik nama seperti Mesir, Roma, atau Maya. Pencarian bekerja di semua bahasa situs.",
+    "type": "Peradaban",
+    "recent": "Pencarian terakhir",
+    "popular": "Pencarian populer",
+    "clear": "Hapus",
+    "filters": "Filter",
+    "typeFilter": "Jenis konten",
+    "civFilter": "Peradaban",
+    "periodFilter": "Periode",
+    "regionFilter": "Wilayah",
+    "all": "Semua",
+    "reset": "Atur ulang filter",
+    "before": "Sebelum {y}",
+    "after": "Sesudah {y}",
+    "resultsBrowse": "{n} hasil",
+    "noneFilters": "Tidak ada hasil yang cocok dengan filter ini.",
+    "suggestions": "Saran"
+  },
+  "era": {
+    "bce": "SM",
+    "ce": "M",
+    "circa": "k."
+  },
+  "regions": {
+    "africa": "Afrika",
+    "middleEast": "Timur Tengah",
+    "europe": "Eropa",
+    "asia": "Asia",
+    "americas": "Amerika"
+  },
+  "about": {
+    "title": "Tentang proyek ini",
+    "body1": "Sejarah & Peradaban adalah ensiklopedia digital multibahasa tentang sejarah manusia, dibangun untuk tumbuh dari segelintir halaman menjadi ribuan.",
+    "body2": "Setiap halaman mengikuti satu alur kerja: riset, draf, verifikasi sumber, tinjauan manusia, terbit. Halaman yang belum menyelesaikan tinjauan ditandai sebagai draf.",
+    "body3": "Gambar hanya digunakan bila lisensinya mengizinkan, dan setiap gambar mencantumkan sumber, pembuat, dan lisensinya."
+  },
+  "footer": {
+    "explore": "Jelajahi",
+    "project": "Proyek",
+    "languages": "Bahasa",
+    "disclaimer": "Konten yang ditandai sebagai draf belum sepenuhnya diverifikasi terhadap sumber."
+  },
+  "breadcrumb": {
+    "home": "Beranda",
+    "label": "Breadcrumb"
+  },
+  "types": {
+    "civilization": "Peradaban",
+    "person": "Tokoh",
+    "event": "Peristiwa",
+    "place": "Tempat",
+    "article": "Artikel",
+    "mystery": "Misteri",
+    "artifact": "Artefak",
+    "technology": "Teknologi"
+  },
+  "lists": {
+    "people": {
+      "title": "Tokoh sejarah",
+      "intro": "Penguasa, jenderal, dan pemikir yang membentuk dunia mereka."
+    },
+    "events": {
+      "title": "Peristiwa",
+      "intro": "Pertempuran, pendirian, dan titik balik, dalam urutan kronologis."
+    },
+    "places": {
+      "title": "Tempat",
+      "intro": "Kota dan situs arkeologi, masing-masing dengan lokasinya."
+    },
+    "articles": {
+      "title": "Artikel",
+      "intro": "Bacaan singkat berbasis sumber. Setiap artikel mencantumkan rujukannya."
+    }
+  },
+  "detail": {
+    "life": "Kehidupan",
+    "date": "Tanggal",
+    "location": "Lokasi",
+    "coordinates": "Koordinat",
+    "certainty": "Kepastian",
+    "certaintyValues": {
+      "established": "Mapan",
+      "approximate": "Tanggal perkiraan",
+      "debated": "Diperdebatkan di kalangan ahli"
+    },
+    "kind": {
+      "city": "Kota",
+      "site": "Situs arkeologi"
+    },
+    "civilizations": "Peradaban",
+    "people": "Tokoh",
+    "events": "Peristiwa",
+    "places": "Tempat",
+    "articles": "Artikel",
+    "sources": "Sumber & rujukan",
+    "sourcesNote": "Rujukan bibliografi untuk memulai verifikasi. Belum diperiksa halaman demi halaman oleh peninjau manusia.",
+    "noSources": "Belum ada sumber yang dilampirkan. Halaman ini tetap draf sampai sumber ditambahkan.",
+    "primary": "Sumber primer",
+    "academic": "Karya akademik",
+    "by": "Oleh",
+    "published": "Diterbitkan",
+    "updated": "Diperbarui",
+    "minRead": "Baca {n} menit",
+    "count": "{n} entri",
+    "circa": "k.",
+    "born": "lahir",
+    "died": "wafat",
+    "authorPage": "Penulis",
+    "authorArticles": "Artikel oleh penulis ini",
+    "backTo": "Kembali ke {x}"
+  },
+  "roles": {
+    "ruler": "Penguasa",
+    "statesman": "Negarawan"
+  },
+  "rel": {
+    "people": "Tokoh",
+    "events": "Peristiwa",
+    "places": "Tempat",
+    "articles": "Artikel",
+    "civilizations": "Peradaban",
+    "sources": "Sumber dan bacaan lanjutan",
+    "timeline": "Lini masa"
+  },
+  "lbl": {
+    "born": "Lahir",
+    "died": "Wafat",
+    "date": "Tanggal",
+    "coordinates": "Koordinat",
+    "unknown": "tidak diketahui",
+    "author": "Penulis",
+    "updated": "Terakhir diperbarui",
+    "readingTime": "Baca {n} menit",
+    "openMap": "Buka di OpenStreetMap",
+    "sourcesNote": "Karya-karya ini tercantum sebagai bacaan yang dianjurkan. Pernyataan-pernyataan individual di halaman ini belum diperiksa terhadapnya halaman demi halaman.",
+    "role": "Peran"
+  },
+  "pages": {
+    "people": {
+      "title": "Tokoh",
+      "intro": "Penguasa, negarawan, dan tokoh lain yang membentuk dunia kuno."
+    },
+    "events": {
+      "title": "Peristiwa",
+      "intro": "Pertempuran, penaklukan, dan titik balik, dalam urutan kronologis."
+    },
+    "places": {
+      "title": "Tempat",
+      "intro": "Kota, kuil, dan situs arkeologi, dengan koordinat."
+    },
+    "articles": {
+      "title": "Artikel",
+      "intro": "Penjelasan singkat yang menghubungkan peradaban, tokoh, peristiwa, dan tempat."
+    }
+  },
+  "timeline": {
+    "title": "Lini masa",
+    "intro": "Perbesar dan bergeraklah sepanjang waktu. Batang menunjukkan peradaban, titik menunjukkan peristiwa. Pilih peristiwa untuk detail.",
+    "zoomIn": "Perbesar",
+    "zoomOut": "Perkecil",
+    "reset": "Tampilkan semua",
+    "panBack": "Lebih awal",
+    "panForward": "Lebih akhir",
+    "viewing": "Menampilkan {a} – {b}",
+    "jump": "Lompat ke",
+    "eras": {
+      "ancient": "Sejarah Kuno",
+      "classical": "Zaman Klasik",
+      "lateAntiquity": "Zaman Kuno Akhir",
+      "middleAges": "Abad Pertengahan",
+      "earlyModern": "Zaman Modern Awal",
+      "modern": "Sejarah Modern"
+    },
+    "civRow": "Peradaban",
+    "eventRow": "Peristiwa",
+    "inView": "Peristiwa dalam tampilan ini",
+    "none": "Belum ada apa pun pada periode ini. Koleksi terus bertambah.",
+    "close": "Tutup",
+    "openPage": "Buka halaman lengkap",
+    "openCiv": "Buka halaman peradaban"
+  },
+  "eras": {
+    "prehistory": "Prasejarah",
+    "ancient": "Sejarah Kuno",
+    "classical": "Zaman Klasik",
+    "lateAntiquity": "Zaman Kuno Akhir",
+    "middleAges": "Abad Pertengahan",
+    "earlyModern": "Zaman Modern Awal",
+    "modern": "Sejarah Modern"
+  },
+  "map": {
+    "title": "Peta sejarah",
+    "intro": "Jelajahi tempat menurut peradaban. Pilih tempat untuk detail.",
+    "allCivs": "Semua peradaban",
+    "civFilter": "Peradaban",
+    "list": "Tempat",
+    "hint": "Pilih tempat di peta atau dalam daftar.",
+    "baseNote": "Peta dasar menunjukkan geografi modern. Perbatasan historis belum digambar.",
+    "open": "Buka peta",
+    "viewPage": "Buka halaman lengkap",
+    "loading": "Memuat peta…"
+  },
+  "periods": {
+    "prehistory": "Prasejarah",
+    "ancient": "Sejarah Kuno",
+    "classical": "Zaman Klasik",
+    "lateAntiquity": "Zaman Kuno Akhir",
+    "middleAges": "Abad Pertengahan",
+    "earlyModern": "Zaman Modern Awal",
+    "modern": "Sejarah Modern"
+  },
+  "tl": {
+    "title": "Lini masa interaktif",
+    "intro": "Perbesar dan perkecil, lalu pilih peristiwa untuk detail. Batas-batas zaman bersifat konvensional dan berbeda di kalangan sejarawan.",
+    "zoomIn": "Perbesar",
+    "zoomOut": "Perkecil",
+    "close": "Tutup",
+    "allCivs": "Semua peradaban",
+    "civFilter": "Peradaban",
+    "open": "Buka lini masa interaktif",
+    "viewPage": "Buka halaman lengkap",
+    "civBars": "Peradaban",
+    "eventsRow": "Peristiwa"
+  },
+  "quiz": {
+    "title": "Kuis",
+    "intro": "Uji pengetahuan Anda tentang sebuah peradaban. Jawaban dan penjelasan muncul di akhir.",
+    "count": "{n} pertanyaan",
+    "question": "Pertanyaan {n} dari {m}",
+    "next": "Berikutnya",
+    "previous": "Sebelumnya",
+    "finish": "Selesai",
+    "chooseFirst": "Pilih jawaban untuk melanjutkan.",
+    "score": "Skor: {s} dari {m}",
+    "correctN": "Jawaban benar: {n}",
+    "wrongN": "Jawaban salah: {n}",
+    "yourAnswer": "Jawaban Anda",
+    "correctAnswer": "Jawaban benar",
+    "explanation": "Penjelasan",
+    "retake": "Ulangi kuis",
+    "all": "Semua kuis",
+    "correct": "Benar",
+    "wrong": "Salah"
+  },
+  "cmp": {
+    "title": "Bandingkan peradaban",
+    "intro": "Letakkan dua peradaban berdampingan. Perbandingan ini menggambarkan persamaan dan perbedaan. Tidak memberi peringkat.",
+    "civA": "Peradaban pertama",
+    "civB": "Peradaban kedua",
+    "quick": "Perbandingan cepat",
+    "note": "Baris untuk militer, sains, dan budaya belum disertakan. Teks ini orientasi singkat dan belum diverifikasi halaman demi halaman.",
+    "dims": {
+      "period": "Periode",
+      "region": "Wilayah",
+      "geography": "Geografi",
+      "government": "Pemerintahan",
+      "religion": "Agama",
+      "writing": "Tulisan",
+      "architecture": "Arsitektur",
+      "economy": "Ekonomi"
+    }
+  },
+  "otd": {
+    "title": "Hari Ini dalam Sejarah",
+    "intro": "Peristiwa sejarah yang terjadi pada tanggal kalender tertentu.",
+    "today": "Hari ini",
+    "month": "Bulan",
+    "day": "Tanggal",
+    "none": "Tidak ada entri untuk tanggal ini dalam kumpulan data saat ini.",
+    "upcoming": "Tanggal berikutnya dalam kumpulan data",
+    "note": "Tanggal peristiwa kuno mengikuti kalender Julian, dan ketepatan hingga hari bervariasi. Hanya entri dengan tanggal terdokumentasi yang ditampilkan."
+  },
+  "mys": {
+    "title": "Misteri sejarah",
+    "intro": "Pertanyaan terbuka dari masa lalu. Setiap entri memisahkan apa yang diketahui dari apa yang hanya diusulkan.",
+    "note": "Teori disajikan sebagai teori. Tidak ada di sini yang ditawarkan sebagai fakta mapan kecuali entri menyatakannya demikian.",
+    "sections": {
+      "know": "Yang kita ketahui",
+      "evidence": "Bukti",
+      "unknown": "Yang tidak kita ketahui",
+      "theories": "Teori sejarah",
+      "arguments": "Argumen",
+      "uncertainty": "Ketidakpastian"
+    }
+  },
+  "arch": {
+    "title": "Arkeologi",
+    "intro": "Situs dan benda yang membawa bukti sejarah kuno.",
+    "sites": "Situs arkeologi",
+    "artifacts": "Artefak",
+    "heldAt": "Disimpan di"
+  },
+  "tech": {
+    "title": "Teknologi kuno",
+    "intro": "Bagaimana masyarakat kuno membangun, mengalirkan air, dan menyimpan catatan.",
+    "category": "Bidang",
+    "categories": {
+      "construction": "Konstruksi",
+      "water": "Pengelolaan air",
+      "writing": "Bahan tulisan"
+    }
+  },
+  "tree": {
+    "title": "Silsilah keluarga",
+    "intro": "Silsilah keluarga interaktif. Pilih tokoh yang memiliki halaman untuk membukanya.",
+    "legend": {
+      "parent": "Orang tua ke anak",
+      "spouse": "Pasangan",
+      "partner": "Mitra (pernikahan resmi tidak pasti atau tidak terbukti)"
+    },
+    "relationships": "Hubungan dalam bentuk teks",
+    "rel": {
+      "parent": "{a} adalah orang tua {b}",
+      "spouse": "{a} dan {b} adalah pasangan",
+      "partner": "{a} dan {b} adalah mitra"
+    }
+  },
+  "legalNav": {
+    "contact": "Kontak",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Syarat & Ketentuan",
+    "disclaimer": "Penafian",
+    "cookies": "Kebijakan Cookie",
+    "sources": "Sumber",
+    "authors": "Penulis"
+  },
+  "legal": {
+    "notConfigured": "[akan diisi oleh operator situs]",
+    "template": "Teks templat. Operator situs harus melengkapi data operator dan meminta peninjauan hukum atas halaman ini sebelum peluncuran.",
+    "lastUpdated": "Terakhir diperbarui",
+    "contactIntro": "Pertanyaan, koreksi, dan usulan sumber sangat diterima. Koreksi konten sejarah paling membantu bila menyebutkan sumber.",
+    "noEmail": "Belum ada alamat kontak yang dikonfigurasi.",
+    "emailLabel": "Email",
+    "sourcesIntro": "Semua karya yang tercantum sebagai bacaan yang dianjurkan di seluruh situs. Mencantumkan sebuah karya tidak berarti setiap pernyataan di halaman telah diperiksa terhadapnya. Halaman tetap draf sampai pemeriksaan itu dilakukan.",
+    "citedOn": "Dirujuk di",
+    "authorsIntro": "Orang dan tim yang menulis serta meninjau konten."
+  },
+  "consent": {
+    "text": "Situs ini dapat menggunakan Google Analytics untuk memahami halaman mana yang dibaca. Analytics hanya dimuat setelah Anda menerima. Menolak tidak memengaruhi cara kerja situs.",
+    "accept": "Terima",
+    "decline": "Tolak",
+    "settings": "Pengaturan cookie"
+  }
+}

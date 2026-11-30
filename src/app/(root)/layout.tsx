@@ -6,7 +6,6 @@ export default function RootRedirectLayout({ children }: { children: React.React
   return (
     <html lang="en" className={fontVariables} suppressHydrationWarning>
       <head>
-        <meta name="robots" content="noindex" />
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
       </head>
       <body>{children}</body>

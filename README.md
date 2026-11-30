@@ -48,6 +48,55 @@ Images: records carry source, creator, license, licenseUrl and attribution (`Ima
 `src/data/*.ts` holds civilizations, people, events, places, articles, sources, authors. Entities reference each other by id (`civIds`, `personIds`, `eventIds`, `placeIds`, `sourceIds`, `authorId`);
 `src/lib/content.ts` resolves the relations, so a page links to everything related automatically. Add a record and its pages, cards, search entry and cross-links appear on the next build.
 Seed: 6 civilizations, 10 people, 8 events, 8 places, 5 articles, 10 sources, 1 collective author ("Editorial team", no invented credentials).
+
+A multilingual digital encyclopedia of human history (EN, AR, DE, FR, ES, IT, ZH), built as a static Next.js site.
+**Status: Phase 4 of 6** (timeline and map). See "Roadmap".
+
+## Tech stack
+Next.js 15 (App Router, static export) · TypeScript · Tailwind CSS 3 · no database or backend required yet.
+
+## Installation
+```bash
+npm install
+cp .env.example .env.local   # set NEXT_PUBLIC_SITE_URL (and NEXT_PUBLIC_BASE_PATH for GitHub project pages)
+```
+
+## Development
+```bash
+npm run dev        # http://localhost:3000  (redirects to your browser language)
+npm run typecheck
+```
+
+## Build and deployment
+```bash
+npm run build      # outputs the static site to ./out
+```
+Deploy `./out` to GitHub Pages, Cloudflare Pages, Netlify or any static host.
+For `https://user.github.io/repo` set `NEXT_PUBLIC_BASE_PATH=/repo` before building.
+
+## Environment variables
+| Variable | Purpose |
+|---|---|
+| `NEXT_PUBLIC_SITE_URL` | Absolute site URL for canonical, hreflang, sitemap |
+| `NEXT_PUBLIC_BASE_PATH` | Sub-path for GitHub project pages |
+
+## Multilingual system
+- URLs: `/en/…`, `/ar/…`, `/de/…`, `/fr/…`, `/es/…`, `/it/…`, `/zh/…`. Arabic renders with `dir="rtl"`.
+- Root `/` picks a language client-side: saved choice (localStorage/cookie) → browser languages → English. IP is never used.
+- Every page emits canonical + `hreflang` (including `x-default`).
+- UI strings: `src/i18n/dictionaries/<lang>.json`. Content text lives per language inside each record, with English fallback and a visible "not translated" notice.
+- **Add a language:** add it to `src/i18n/config.ts`, create its dictionary, register it in `get-dictionary.ts`, add names to the seed data.
+
+## Content management
+Content is data, not components: `src/data/civilizations.ts` (one object per civilization; `names` in all languages, `summary` per language, `keywords` for search synonyms).
+Every record has `status: "draft" | "reviewed"`. Drafts are `noindex` and excluded from the sitemap until a human has verified them against sources.
+Editorial workflow: research → draft → source verification → human review → publish. AI must not publish facts unverified.
+Images: records carry source, creator, license, licenseUrl and attribution (`ImageRecord`). No image is shipped without a verified license.
+
+## Data model (Phase 2)
+`src/data/*.ts` holds civilizations, people, events, places, articles, sources, authors. Entities reference each other by id (`civIds`, `personIds`, `eventIds`, `placeIds`, `sourceIds`, `authorId`);
+`src/lib/content.ts` resolves the relations, so a page links to everything related automatically. Add a record and its pages, cards, search entry and cross-links appear on the next build.
+Seed: 6 civilizations, 10 people, 8 events, 8 places, 5 articles, 10 sources, 1 collective author ("Editorial team", no invented credentials).
 All records are `draft`: noindex, excluded from the sitemap, with a visible notice. Source lists are recommended reading, not yet claim-by-claim verification.
 Missing translations fall back to English with a visible notice (summaries exist in EN/AR for most records; articles in EN only).
 

@@ -1,0 +1,410 @@
+{
+  "site": {
+    "name": "Historica",
+    "tagline": "Uma enciclopédia digital da história humana"
+  },
+  "skip": "Ir para o conteúdo",
+  "nav": {
+    "home": "Início",
+    "civilizations": "Civilizações",
+    "search": "Pesquisa",
+    "about": "Sobre",
+    "menu": "Menu",
+    "primary": "Navegação principal",
+    "people": "Pessoas",
+    "events": "Eventos",
+    "places": "Lugares",
+    "articles": "Artigos",
+    "timeline": "Linha do tempo",
+    "map": "Mapa",
+    "quizzes": "Quizzes",
+    "compare": "Comparar",
+    "onThisDay": "Neste dia",
+    "more": "Mais",
+    "mysteries": "Mistérios",
+    "archaeology": "Arqueologia",
+    "technology": "Tecnologia antiga",
+    "familyTrees": "Árvores genealógicas"
+  },
+  "theme": {
+    "toggle": "Alternar entre modo claro e escuro"
+  },
+  "lang": {
+    "label": "Idioma"
+  },
+  "hero": {
+    "title": "Descubra as histórias que moldaram a civilização humana",
+    "subtitle": "Explore civilizações, impérios, figuras históricas, descobertas arqueológicas, tecnologia antiga e os mistérios do passado.",
+    "placeholder": "Pesquise história, civilizações, pessoas, lugares...",
+    "button": "Pesquisar"
+  },
+  "home": {
+    "featured": "Explorar civilizações",
+    "viewAll": "Ver todas as civilizações",
+    "regions": "Explorar o mundo",
+    "chronologyTitle": "Civilizações ao longo do tempo",
+    "chronologyIntro": "Cada barra mostra a duração aproximada de uma civilização. Selecione uma para abrir sua página.",
+    "openTimeline": "Abrir a linha do tempo interativa",
+    "openMap": "Abrir o mapa"
+  },
+  "civ": {
+    "title": "Civilizações",
+    "intro": "Das primeiras cidades da Mesopotâmia aos impérios das Américas. Filtre por região para explorar.",
+    "allRegions": "Todas as regiões",
+    "period": "Período",
+    "region": "Região",
+    "notTranslated": "Esta página ainda não foi traduzida para o seu idioma. O texto em inglês é exibido.",
+    "reviewDraft": "Estado: rascunho. Fontes e verificação de fatos ainda estão sendo adicionadas antes de esta página ser publicada como revisada.",
+    "back": "Todas as civilizações",
+    "count": "{n} civilizações"
+  },
+  "search": {
+    "title": "Pesquisa",
+    "placeholder": "Pesquise história, civilizações, pessoas, lugares...",
+    "button": "Pesquisar",
+    "results": "{n} resultados para “{q}”",
+    "none": "Nenhum resultado para “{q}”. Verifique a ortografia ou tente um termo mais amplo, como uma civilização ou região.",
+    "hint": "Digite um nome como Egito, Roma ou Maia. A pesquisa funciona em todos os idiomas do site.",
+    "type": "Civilização",
+    "recent": "Pesquisas recentes",
+    "popular": "Pesquisas populares",
+    "clear": "Limpar",
+    "filters": "Filtros",
+    "typeFilter": "Tipo de conteúdo",
+    "civFilter": "Civilização",
+    "periodFilter": "Período",
+    "regionFilter": "Região",
+    "all": "Todos",
+    "reset": "Redefinir filtros",
+    "before": "Antes de {y}",
+    "after": "Depois de {y}",
+    "resultsBrowse": "{n} resultados",
+    "noneFilters": "Nenhum resultado corresponde a estes filtros.",
+    "suggestions": "Sugestões"
+  },
+  "era": {
+    "bce": "a.C.",
+    "ce": "d.C.",
+    "circa": "c."
+  },
+  "regions": {
+    "africa": "África",
+    "middleEast": "Oriente Médio",
+    "europe": "Europa",
+    "asia": "Ásia",
+    "americas": "Américas"
+  },
+  "about": {
+    "title": "Sobre este projeto",
+    "body1": "História & Civilizações é uma enciclopédia digital multilíngue da história humana, criada para crescer de algumas páginas para milhares.",
+    "body2": "Cada página segue um mesmo fluxo: pesquisa, rascunho, verificação de fontes, revisão humana, publicação. Páginas que não concluíram a revisão são marcadas como rascunho.",
+    "body3": "Imagens só são usadas quando sua licença permite, e cada imagem traz sua fonte, autor e licença."
+  },
+  "footer": {
+    "explore": "Explorar",
+    "project": "Projeto",
+    "languages": "Idiomas",
+    "disclaimer": "O conteúdo marcado como rascunho ainda não foi totalmente verificado em relação às fontes."
+  },
+  "breadcrumb": {
+    "home": "Início",
+    "label": "Trilha de navegação"
+  },
+  "types": {
+    "civilization": "Civilização",
+    "person": "Pessoa",
+    "event": "Evento",
+    "place": "Lugar",
+    "article": "Artigo",
+    "mystery": "Mistério",
+    "artifact": "Artefato",
+    "technology": "Tecnologia"
+  },
+  "lists": {
+    "people": {
+      "title": "Figuras históricas",
+      "intro": "Governantes, generais e pensadores que moldaram seus mundos."
+    },
+    "events": {
+      "title": "Eventos",
+      "intro": "Batalhas, fundações e pontos de virada, em ordem cronológica."
+    },
+    "places": {
+      "title": "Lugares",
+      "intro": "Cidades e sítios arqueológicos, cada um com sua localização."
+    },
+    "articles": {
+      "title": "Artigos",
+      "intro": "Leituras curtas baseadas em fontes. Cada artigo lista suas referências."
+    }
+  },
+  "detail": {
+    "life": "Vida",
+    "date": "Data",
+    "location": "Localização",
+    "coordinates": "Coordenadas",
+    "certainty": "Certeza",
+    "certaintyValues": {
+      "established": "Bem estabelecido",
+      "approximate": "Data aproximada",
+      "debated": "Debatido entre estudiosos"
+    },
+    "kind": {
+      "city": "Cidade",
+      "site": "Sítio arqueológico"
+    },
+    "civilizations": "Civilizações",
+    "people": "Pessoas",
+    "events": "Eventos",
+    "places": "Lugares",
+    "articles": "Artigos",
+    "sources": "Fontes e referências",
+    "sourcesNote": "Referências bibliográficas para iniciar a verificação. Ainda não foram conferidas página por página por um revisor humano.",
+    "noSources": "Nenhuma fonte foi anexada ainda. Esta página permanece rascunho até que sejam.",
+    "primary": "Fonte primária",
+    "academic": "Obra acadêmica",
+    "by": "Por",
+    "published": "Publicado",
+    "updated": "Atualizado",
+    "minRead": "{n} min de leitura",
+    "count": "{n} registros",
+    "circa": "c.",
+    "born": "nascimento",
+    "died": "morte",
+    "authorPage": "Autor",
+    "authorArticles": "Artigos deste autor",
+    "backTo": "Voltar para {x}"
+  },
+  "roles": {
+    "ruler": "Governante",
+    "statesman": "Estadista"
+  },
+  "rel": {
+    "people": "Pessoas",
+    "events": "Eventos",
+    "places": "Lugares",
+    "articles": "Artigos",
+    "civilizations": "Civilizações",
+    "sources": "Fontes e leitura adicional",
+    "timeline": "Linha do tempo"
+  },
+  "lbl": {
+    "born": "Nascimento",
+    "died": "Morte",
+    "date": "Data",
+    "coordinates": "Coordenadas",
+    "unknown": "desconhecido",
+    "author": "Autor",
+    "updated": "Última atualização",
+    "readingTime": "{n} min de leitura",
+    "openMap": "Abrir no OpenStreetMap",
+    "sourcesNote": "Estas obras são listadas como leitura recomendada. As afirmações individuais desta página ainda não foram conferidas nelas página por página.",
+    "role": "Função"
+  },
+  "pages": {
+    "people": {
+      "title": "Pessoas",
+      "intro": "Governantes, estadistas e outras figuras que moldaram o mundo antigo."
+    },
+    "events": {
+      "title": "Eventos",
+      "intro": "Batalhas, conquistas e pontos de virada, em ordem cronológica."
+    },
+    "places": {
+      "title": "Lugares",
+      "intro": "Cidades, santuários e sítios arqueológicos, com coordenadas."
+    },
+    "articles": {
+      "title": "Artigos",
+      "intro": "Explicações curtas que conectam civilizações, pessoas, eventos e lugares."
+    }
+  },
+  "timeline": {
+    "title": "Linha do tempo",
+    "intro": "Dê zoom e navegue pelo tempo. Barras mostram civilizações, pontos mostram eventos. Selecione um evento para ver detalhes.",
+    "zoomIn": "Ampliar",
+    "zoomOut": "Reduzir",
+    "reset": "Mostrar tudo",
+    "panBack": "Anterior",
+    "panForward": "Posterior",
+    "viewing": "Mostrando {a} – {b}",
+    "jump": "Ir para",
+    "eras": {
+      "ancient": "História Antiga",
+      "classical": "Antiguidade Clássica",
+      "lateAntiquity": "Antiguidade Tardia",
+      "middleAges": "Idade Média",
+      "earlyModern": "Início da Idade Moderna",
+      "modern": "História Moderna"
+    },
+    "civRow": "Civilizações",
+    "eventRow": "Eventos",
+    "inView": "Eventos nesta visualização",
+    "none": "Nada neste período ainda. A coleção continua crescendo.",
+    "close": "Fechar",
+    "openPage": "Abrir página completa",
+    "openCiv": "Abrir página da civilização"
+  },
+  "eras": {
+    "prehistory": "Pré-história",
+    "ancient": "História Antiga",
+    "classical": "Antiguidade Clássica",
+    "lateAntiquity": "Antiguidade Tardia",
+    "middleAges": "Idade Média",
+    "earlyModern": "Início da Idade Moderna",
+    "modern": "História Moderna"
+  },
+  "map": {
+    "title": "Mapa histórico",
+    "intro": "Explore lugares por civilização. Selecione um lugar para ver detalhes.",
+    "allCivs": "Todas as civilizações",
+    "civFilter": "Civilização",
+    "list": "Lugares",
+    "hint": "Selecione um lugar no mapa ou na lista.",
+    "baseNote": "O mapa base mostra a geografia moderna. Fronteiras históricas ainda não foram desenhadas.",
+    "open": "Abrir o mapa",
+    "viewPage": "Abrir página completa",
+    "loading": "Carregando o mapa…"
+  },
+  "periods": {
+    "prehistory": "Pré-história",
+    "ancient": "História Antiga",
+    "classical": "Antiguidade Clássica",
+    "lateAntiquity": "Antiguidade Tardia",
+    "middleAges": "Idade Média",
+    "earlyModern": "Início da Idade Moderna",
+    "modern": "História Moderna"
+  },
+  "tl": {
+    "title": "Linha do tempo interativa",
+    "intro": "Amplie e reduza, depois selecione um evento para ver detalhes. Os limites das eras são convencionais e variam entre os historiadores.",
+    "zoomIn": "Ampliar",
+    "zoomOut": "Reduzir",
+    "close": "Fechar",
+    "allCivs": "Todas as civilizações",
+    "civFilter": "Civilização",
+    "open": "Abrir a linha do tempo interativa",
+    "viewPage": "Abrir página completa",
+    "civBars": "Civilizações",
+    "eventsRow": "Eventos"
+  },
+  "quiz": {
+    "title": "Quizzes",
+    "intro": "Teste o que você sabe sobre uma civilização. Respostas e explicações aparecem no final.",
+    "count": "{n} perguntas",
+    "question": "Pergunta {n} de {m}",
+    "next": "Próxima",
+    "previous": "Anterior",
+    "finish": "Concluir",
+    "chooseFirst": "Escolha uma resposta para continuar.",
+    "score": "Pontuação: {s} de {m}",
+    "correctN": "Respostas certas: {n}",
+    "wrongN": "Respostas erradas: {n}",
+    "yourAnswer": "Sua resposta",
+    "correctAnswer": "Resposta certa",
+    "explanation": "Explicação",
+    "retake": "Refazer o quiz",
+    "all": "Todos os quizzes",
+    "correct": "Certo",
+    "wrong": "Errado"
+  },
+  "cmp": {
+    "title": "Comparar civilizações",
+    "intro": "Coloque duas civilizações lado a lado. A comparação descreve semelhanças e diferenças. Ela não as classifica.",
+    "civA": "Primeira civilização",
+    "civB": "Segunda civilização",
+    "quick": "Comparações rápidas",
+    "note": "Linhas sobre militares, ciência e cultura ainda não estão incluídas. O texto é uma orientação curta e ainda não foi verificado página por página.",
+    "dims": {
+      "period": "Período",
+      "region": "Região",
+      "geography": "Geografia",
+      "government": "Governo",
+      "religion": "Religião",
+      "writing": "Escrita",
+      "architecture": "Arquitetura",
+      "economy": "Economia"
+    }
+  },
+  "otd": {
+    "title": "Neste dia",
+    "intro": "Eventos históricos que aconteceram em uma determinada data do calendário.",
+    "today": "Hoje",
+    "month": "Mês",
+    "day": "Dia",
+    "none": "Nenhum registro para esta data no conjunto de dados atual.",
+    "upcoming": "Próximas datas no conjunto de dados",
+    "note": "As datas de eventos antigos seguem o calendário juliano, e a precisão em nível de dia varia. Apenas registros com data documentada são exibidos."
+  },
+  "mys": {
+    "title": "Mistérios históricos",
+    "intro": "Questões em aberto do passado. Cada registro separa o que é conhecido do que é apenas proposto.",
+    "note": "Teorias são apresentadas como teorias. Nada aqui é oferecido como fato estabelecido, a menos que o registro o diga.",
+    "sections": {
+      "know": "O que sabemos",
+      "evidence": "Evidências",
+      "unknown": "O que não sabemos",
+      "theories": "Teorias históricas",
+      "arguments": "Argumentos",
+      "uncertainty": "Incerteza"
+    }
+  },
+  "arch": {
+    "title": "Arqueologia",
+    "intro": "Sítios e objetos que carregam as evidências da história antiga.",
+    "sites": "Sítios arqueológicos",
+    "artifacts": "Artefatos",
+    "heldAt": "Conservado em"
+  },
+  "tech": {
+    "title": "Tecnologia antiga",
+    "intro": "Como as sociedades antigas construíam, moviam água e mantinham registros.",
+    "category": "Campo",
+    "categories": {
+      "construction": "Construção",
+      "water": "Gestão da água",
+      "writing": "Materiais de escrita"
+    }
+  },
+  "tree": {
+    "title": "Árvores genealógicas",
+    "intro": "Árvores genealógicas interativas. Selecione uma pessoa com página para abri-la.",
+    "legend": {
+      "parent": "De pais para filhos",
+      "spouse": "Cônjuge",
+      "partner": "Parceiro (casamento formal incerto ou não estabelecido)"
+    },
+    "relationships": "Relações em forma de texto",
+    "rel": {
+      "parent": "{a} é pai/mãe de {b}",
+      "spouse": "{a} e {b} eram cônjuges",
+      "partner": "{a} e {b} eram parceiros"
+    }
+  },
+  "legalNav": {
+    "contact": "Contato",
+    "privacy": "Política de Privacidade",
+    "terms": "Termos e Condições",
+    "disclaimer": "Aviso legal",
+    "cookies": "Política de Cookies",
+    "sources": "Fontes",
+    "authors": "Autores"
+  },
+  "legal": {
+    "notConfigured": "[a ser preenchido pelo operador do site]",
+    "template": "Texto modelo. O operador do site deve preencher os dados do operador e submeter esta página a revisão jurídica antes do lançamento.",
+    "lastUpdated": "Última atualização",
+    "contactIntro": "Perguntas, correções e sugestões de fontes são bem-vindas. Correções de conteúdo histórico ajudam mais quando citam uma fonte.",
+    "noEmail": "Nenhum endereço de contato foi configurado ainda.",
+    "emailLabel": "E-mail",
+    "sourcesIntro": "Todas as obras listadas como leitura recomendada no site. Listar uma obra não significa que cada afirmação de uma página já foi verificada nela. As páginas permanecem rascunhos até que essa verificação seja feita.",
+    "citedOn": "Citada em",
+    "authorsIntro": "As pessoas e equipes que escrevem e revisam o conteúdo."
+  },
+  "consent": {
+    "text": "Este site pode usar o Google Analytics para entender quais páginas são lidas. Ele só carrega depois que você aceita. Recusar não afeta o funcionamento do site.",
+    "accept": "Aceitar",
+    "decline": "Recusar",
+    "settings": "Configurações de cookies"
+  }
+}

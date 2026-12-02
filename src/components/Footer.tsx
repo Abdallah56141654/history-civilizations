@@ -30,6 +30,7 @@ export default function Footer({ lang, dict }: { lang: Lang; dict: Dictionary })
             <li><Link href={`/${lang}/technology/`} className="hover:text-lapis">{dict.nav.technology}</Link></li>
             <li><Link href={`/${lang}/family-trees/`} className="hover:text-lapis">{dict.nav.familyTrees}</Link></li>
             <li><Link href={`/${lang}/search/`} className="hover:text-lapis">{dict.nav.search}</Link></li>
+            <li><Link href={`/${lang}/kan-ezay/`} className="hover:text-lapis">{lang === "ar" ? "قناة كان ازاي" : "Kan Ezay"}</Link></li>
             <li><Link href={`/${lang}/about/`} className="hover:text-lapis">{dict.nav.about}</Link></li>
           </ul>
         </div>

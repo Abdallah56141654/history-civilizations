@@ -1,20 +1,234 @@
 export const KAN_EZAY_CHANNEL = "https://www.youtube.com/@KanEzayAr";
 export const KAN_EZAY_SUBSCRIBE = "https://www.youtube.com/@KanEzayAr?sub_confirmation=1";
 
-export type KanEzayEpisode = { n: number; title: string; topicEn: string; topicAr: string; url: string };
+export type KanEzaySource = { title: string; url: string };
+
+export type KanEzayEpisode = {
+  n: number;
+  title: string;
+  topicEn: string;
+  topicAr: string;
+  url?: string;
+  summaryAr: string;
+  summaryEn: string;
+  sources: KanEzaySource[];
+};
 
 export const kanEzayEpisodes: KanEzayEpisode[] = [
-  { n: 1, title: "كان ازاي الإنسان القديم بينام؟", topicEn: "Sleep", topicAr: "النوم", url: "https://youtu.be/wwMCJ9I_uEE" },
-  { n: 2, title: "كان ازاي الإنسان القديم بياكل؟", topicEn: "Food", topicAr: "الأكل", url: "https://youtu.be/RwlI-mO0I4A" },
-  { n: 3, title: "كان ازاي الإنسان القديم بيتكلم؟", topicEn: "Language", topicAr: "اللغة", url: "https://youtu.be/bXyOqGOmlZQ" },
-  { n: 4, title: "كان ازاي الإنسان القديم بيلبس؟", topicEn: "Clothing", topicAr: "الملبس", url: "https://youtu.be/kvAu0-3FgFA" },
-  { n: 5, title: "كان ازاي الإنسان القديم بيرسم على حيطة الكهف؟", topicEn: "Cave art", topicAr: "رسم الكهوف", url: "https://youtu.be/MI63OZCTHtM" },
-  { n: 6, title: "كان ازاي الإنسان القديم بيداوي نفسه؟", topicEn: "Medicine", topicAr: "الطب", url: "https://youtu.be/6kaAiFhGoms" },
-  { n: 7, title: "كان ازاي الإنسان القديم بنى أول بيت؟", topicEn: "The first houses", topicAr: "أول البيوت", url: "https://youtu.be/X5wbG6GbwOQ" },
-  { n: 8, title: "كان ازاي الإنسان القديم خرج من أفريقيا؟", topicEn: "Migration out of Africa", topicAr: "الخروج من أفريقيا", url: "https://youtu.be/sjY740A0Kcw" },
-  { n: 9, title: "كان ازاي الإنسان القديم بيدفن موتاه؟", topicEn: "Burial", topicAr: "دفن الموتى", url: "https://youtu.be/yNp0xbSpTsE" },
-  { n: 10, title: "كان ازاي الإنسان القديم بيزرع؟", topicEn: "The first farming", topicAr: "أول زراعة", url: "https://youtu.be/Wx-4eU38uvI" },
-  { n: 11, title: "كان ازاي الإنسان القديم بيربّي كلب؟", topicEn: "Dog domestication", topicAr: "تدجين الكلب", url: "https://youtu.be/ZlXZT1wME2Q" },
-  { n: 12, title: "كان ازاي الإنسان القديم بيصطاد؟", topicEn: "Hunting", topicAr: "الصيد", url: "https://youtu.be/IoKsQwc0EVo" },
-  { n: 13, title: "كان ازاي الإنسان القديم بيتاجر؟", topicEn: "Early trade", topicAr: "التجارة المبكرة", url: "https://youtu.be/LftfTIQbb7k" },
+  {
+    n: 1, title: "كان ازاي الإنسان القديم بينام؟", topicEn: "Sleep", topicAr: "النوم", url: "https://youtu.be/wwMCJ9I_uEE",
+    summaryAr: "النوم عند الإنسان القديم مكانش زي النهارده: مفيش سراير ولا ساعات منبهة. الحلقة بتحكي ازاي كان بيختار مكان آمن للنوم، وازاي النار والجماعة كانوا بيحموه في الليل، وازاي نومه كان مرتبط بشروق الشمس وغروبها.",
+    summaryEn: "Sleep for early humans looked nothing like today: no beds, no alarm clocks. The episode covers how a safe sleeping spot was chosen, how fire and the group kept sleepers safe at night, and how sleep followed sunrise and sunset.",
+    sources: [{ title: "Sleep - Wikipedia", url: "https://en.wikipedia.org/wiki/Sleep" }],
+  },
+  {
+    n: 2, title: "كان ازاي الإنسان القديم بياكل؟", topicEn: "Food", topicAr: "الأكل", url: "https://youtu.be/RwlI-mO0I4A",
+    summaryAr: "من القطف والصيد لأول طبخة على النار. الحلقة بتتتبع أكل الإنسان القديم: إيه اللي كان بياكله، وازاي الطبخ غيّر جسمه ودماغه، وازاي مشاركة الأكل كانت أول مائدة اجتماعية في التاريخ.",
+    summaryEn: "From gathering and hunting to the first cooked meal. The episode follows what early humans ate, how cooking changed their bodies and brains, and how sharing food became history's first social table.",
+    sources: [{ title: "Hunter-gatherer - Wikipedia", url: "https://en.wikipedia.org/wiki/Hunter-gatherer" }],
+  },
+  {
+    n: 3, title: "كان ازاي الإنسان القديم بيتكلم؟", topicEn: "Language", topicAr: "اللغة", url: "https://youtu.be/bXyOqGOmlZQ",
+    summaryAr: "مفيش حد يعرف بالظبط امتى الإنسان اتكلم أول مرة، لكن العلم ليه تخمينات قوية. الحلقة بتشرح ازاي اللغة ممكن تكون بدأت، وليه كانت أخطر اختراع في تاريخنا: أول مرة فكرة تنتقل من دماغ لدماغ.",
+    summaryEn: "Nobody knows exactly when humans first spoke, but science has strong clues. The episode explains how language may have started and why it was our most powerful invention: the first time an idea moved from one mind to another.",
+    sources: [{ title: "Origin of language - Wikipedia", url: "https://en.wikipedia.org/wiki/Origin_of_language" }],
+  },
+  {
+    n: 4, title: "كان ازاي الإنسان القديم بيلبس؟", topicEn: "Clothing", topicAr: "الملبس", url: "https://youtu.be/kvAu0-3FgFA",
+    summaryAr: "من جلود الحيوانات لأول إبرة وخيط. الحلقة بتحكي ليه لبس الإنسان أصلا، وازاي الهدوم ساعدته يعيش في البرد ويسافر لأماكن جديدة، وازاي اللبس بقى شكل واسايل زينة وهوية مش بس دفا.",
+    summaryEn: "From animal hides to the first needle and thread. The episode tells why humans dressed at all, how clothing let them survive the cold and reach new lands, and how dress became decoration and identity, not just warmth.",
+    sources: [{ title: "History of clothing and textiles - Wikipedia", url: "https://en.wikipedia.org/wiki/History_of_clothing_and_textiles" }],
+  },
+  {
+    n: 5, title: "كان ازاي الإنسان القديم بيرسم على حيطة الكهف؟", topicEn: "Cave art", topicAr: "رسم الكهوف", url: "https://youtu.be/MI63OZCTHtM",
+    summaryAr: "في عمايق الكهوف، من أكتر من 30 ألف سنة، ناس رسمت حيوانات وأيادي بالألوان. الحلقة بتنزل للكهف: إيه اللي رسمه، وإزاي رسمه في الضلمة، وليه ممكن يكون رسم أصلا.",
+    summaryEn: "Deep inside caves, more than 30,000 years ago, people painted animals and hands. The episode goes underground: what they painted, how they worked in the dark, and why they may have painted at all.",
+    sources: [{ title: "Cave painting - Wikipedia", url: "https://en.wikipedia.org/wiki/Cave_painting" }],
+  },
+  {
+    n: 6, title: "كان ازاي الإنسان القديم بيداوي نفسه؟", topicEn: "Medicine", topicAr: "الطب", url: "https://youtu.be/6kaAiFhGoms",
+    summaryAr: "قبل الدكاترة والصيدليات كان في ناس بتعالج الناس بالنباتات والخبرة وحتى بعمليات في الجمجمة. الحلقة بتشرح أول خطوات الطب: إيه اللي عرفوه عن الأعشاب، وازاي اكتشفنا إنهم كانوا بيعالجوا بعض من آلاف السنين.",
+    summaryEn: "Before doctors and pharmacies, people healed each other with plants, experience, and even skull surgery. The episode covers the first steps of medicine: what they knew about herbs, and how we know they treated each other thousands of years ago.",
+    sources: [{ title: "Prehistoric medicine - Wikipedia", url: "https://en.wikipedia.org/wiki/Prehistoric_medicine" }],
+  },
+  {
+    n: 7, title: "كان ازاي الإنسان القديم بنى أول بيت؟", topicEn: "The first houses", topicAr: "أول البيوت", url: "https://youtu.be/X5wbG6GbwOQ",
+    summaryAr: "من خيام العظام والجلود لبيوت الطوب اللبن في أول القرى. الحلقة بتحكي ازاي الإنسان انتقل من مكان مؤقت لبيت ثابت، وليه البيت غيّر شكل العيلة والملكية والحياة اليومية كلها.",
+    summaryEn: "From tents of bone and hide to mudbrick houses in the first villages. The episode tells how humans moved from temporary camps to permanent homes, and why the house changed family, property, and daily life itself.",
+    sources: [{ title: "Çatalhöyük - Wikipedia", url: "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk" }],
+  },
+  {
+    n: 8, title: "كان ازاي الإنسان القديم خرج من أفريقيا؟", topicEn: "Migration out of Africa", topicAr: "الخروج من أفريقيا", url: "https://youtu.be/sjY740A0Kcw",
+    summaryAr: "أجدادنا كلهم عاشوا في أفريقيا، وبعدين مشيوا. الحلقة بتتبع أعظم رحلة في التاريخ: امتى وإزاي خرج الإنسان من أفريقيا، ووصل لآسيا وأوروبا وأستراليا والأمريكتين، وإيه اللي خلى الرحلة ممكنة.",
+    summaryEn: "All our ancestors lived in Africa, then they walked. The episode traces the greatest journey in history: when and how humans left Africa and reached Asia, Europe, Australia, and the Americas, and what made the trip possible.",
+    sources: [{ title: "Early human migrations - Wikipedia", url: "https://en.wikipedia.org/wiki/Early_human_migrations" }],
+  },
+  {
+    n: 9, title: "كان ازاي الإنسان القديم بيدفن موتاه؟", topicEn: "Burial", topicAr: "دفن الموتى", url: "https://youtu.be/yNp0xbSpTsE",
+    summaryAr: "لما الإنسان بدأ يدفن موتاه بالزينة والورد، ده كان يعني إنه بيفكر في الموت بشكل مختلف. الحلقة بتحكي عن أقدم المدافن، وإيه اللي بيقوله الدفن عن أول معتقدات عن اللي بعد الموت.",
+    summaryEn: "When humans began burying their dead with ornaments and flowers, it meant they thought about death differently. The episode covers the oldest graves and what burial tells us about the first beliefs about what comes after.",
+    sources: [{ title: "Sungir - Wikipedia", url: "https://en.wikipedia.org/wiki/Sungir" }],
+  },
+  {
+    n: 10, title: "كان ازاي الإنسان القديم بيزرع؟", topicEn: "The first farming", topicAr: "أول زراعة", url: "https://youtu.be/Wx-4eU38uvI",
+    summaryAr: "بعد ملايين السنين من الصيد والقطف، ناس قررت تزرع بدل ما تدور على الأكل. الحلقة بتشرح ازاي بدأت الزراعة في الهلال الخصيب وغيره، وليه كانت أهم تحوّل في تاريخ البشر، وإيه تمنها الحقيقي.",
+    summaryEn: "After millions of years of hunting and gathering, people decided to grow food instead of searching for it. The episode explains how farming began in the Fertile Crescent and beyond, why it changed everything, and what it truly cost.",
+    sources: [{ title: "Neolithic Revolution - Wikipedia", url: "https://en.wikipedia.org/wiki/Neolithic_Revolution" }],
+  },
+  {
+    n: 11, title: "كان ازاي الإنسان القديم بيربّي كلب؟", topicEn: "Dog domestication", topicAr: "تدجين الكلب", url: "https://youtu.be/ZlXZT1wME2Q",
+    summaryAr: "الكلب أول صاحب للإنسان من قبل الزراعة نفسها. الحلقة بتحكي ازاي الذئاب قربت من مخيمات البشر، وازاي الصداقة دي بدأت، وإزاي الكلب ساعد في الصيد والحراسة من أكتر من 15 ألف سنة.",
+    summaryEn: "The dog was humanity's first friend, before farming itself. The episode tells how wolves approached human camps, how the partnership began, and how dogs helped hunt and guard more than 15,000 years ago.",
+    sources: [{ title: "Domestication of the dog - Wikipedia", url: "https://en.wikipedia.org/wiki/Origin_of_the_domestic_dog" }],
+  },
+  {
+    n: 12, title: "كان ازاي الإنسان القديم بيصطاد؟", topicEn: "Hunting", topicAr: "الصيد", url: "https://youtu.be/IoKsQwc0EVo",
+    summaryAr: "الصيد كان درس في الصبر والتعاون وفهم الحيوان. الحلقة بتحكي عن أساليب الصيد القديمة من الرماح للمصايد والجرى الطويل، وازاي الصيد عمل فرق في شكل المجتمع البشري.",
+    summaryEn: "Hunting was a lesson in patience, teamwork, and reading animals. The episode covers ancient hunting methods from spears to traps and long-distance running, and how hunting shaped human society.",
+    sources: [{ title: "Persistence hunting - Wikipedia", url: "https://en.wikipedia.org/wiki/Persistence_hunting" }],
+  },
+  {
+    n: 13, title: "كان ازاي الإنسان القديم بيتاجر؟", topicEn: "Early trade", topicAr: "التجارة المبكرة", url: "https://youtu.be/LftfTIQbb7k",
+    summaryAr: "قبل الفلوس، كانت البضاعة بتتحرك لمسافات مذهلة: أوبسيديان وملح وصدف وكهرمان. الحلقة بتتبع أول شبكات التبادل، وازاي التجارة نقلت معاها أفكار وتقنيات مش بس حاجات.",
+    summaryEn: "Before money, goods traveled astonishing distances: obsidian, salt, shells, and amber. The episode traces the first exchange networks and how trade carried ideas and techniques, not just things.",
+    sources: [{ title: "Obsidian - Wikipedia", url: "https://en.wikipedia.org/wiki/Obsidian" }],
+  },
+  {
+    n: 14, title: "كان ازاي الإنسان القديم بيعدّ وبيكتب؟", topicEn: "Counting and writing", topicAr: "العد والكتابة",
+    summaryAr: "من عضم محفور بخطوط لرموز الطين لأول حروف. الحلقة بتحكي ازاي الحاجة لحساب الغنم والقمح قادت لأعظم اختراع: الكتابة، اللي خلّت المعرفة تعيش أكتر من صاحبها.",
+    summaryEn: "From notched bones to clay tokens to the first letters. The episode tells how the need to count sheep and grain led to the greatest invention of all, writing, which let knowledge outlive its owner.",
+    sources: [
+      { title: "The Evolution of Writing - Denise Schmandt-Besserat, UT Austin", url: "https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/" },
+      { title: "The Origins of Writing - The Metropolitan Museum of Art", url: "https://www.metmuseum.org/essays/the-origins-of-writing" },
+    ],
+  },
+  {
+    n: 15, title: "كان ازاي الإنسان القديم بيلعب؟", topicEn: "Play and games", topicAr: "اللعب",
+    summaryAr: "اللعب أقدم بكتير من المدن: مزمار من عظم من 40 ألف سنة، طبول، رقص، وألعاب زي لعبة أور الملكية والسينيت. الحلقة بتحكي ازاي الإنسان القديم كان بيتسلّى وليه اللعب جزء من إنسانيتنا.",
+    summaryEn: "Play is far older than cities: a 40,000-year-old bone flute, drums, dance, and board games like the Royal Game of Ur and senet. The episode shows how early humans had fun and why play is part of being human.",
+    sources: [
+      { title: "New flutes document the earliest musical tradition - Nature", url: "https://www.nature.com/articles/nature08169" },
+      { title: "Top 10 historical board games - British Museum", url: "https://www.britishmuseum.org/blog/top-10-historical-board-games" },
+    ],
+  },
+  {
+    n: 16, title: "كان ازاي الإنسان القديم بيشعل النار؟", topicEn: "Making fire", topicAr: "إشعال النار",
+    summaryAr: "السيطرة على النار غيّرت كل حاجة: أكل مطبوخ، دفا، حماية، وحكايات في ضوء النار. الحلقة بتحكي عن أقدم دليل على النار في كهف فوندرويرك، وازاي البشر تعلموا يشعلوها بأنفسهم.",
+    summaryEn: "Controlling fire changed everything: cooked food, warmth, safety, and stories told by firelight. The episode covers the oldest evidence of fire at Wonderwerk Cave and how humans learned to make it themselves.",
+    sources: [
+      { title: "Microstratigraphic evidence of in situ fire - PNAS", url: "https://www.pnas.org/doi/full/10.1073/pnas.1117620109" },
+      { title: "Embers of society: Firelight talk among the Ju/'hoansi - PNAS", url: "https://www.pnas.org/doi/10.1073/pnas.1404212111" },
+    ],
+  },
+  {
+    n: 17, title: "كان ازاي الإنسان القديم بيصنع عدّته؟", topicEn: "Making tools", topicAr: "صناعة الأدوات",
+    summaryAr: "من أحجار لوميكوي الأقدم من جنسنا نفسه، لغراء قطران البتولا ورماح شونينجن وفأس نحاس. الحلقة بتحكي ازاي صناعة الأدوات كانت أول تقنية، وازاي بتقول لنا عن دماغ اللي صنعها.",
+    summaryEn: "From Lomekwi stones older than our own genus to birch-tar glue, the Schoeningen spears, and the copper axe. The episode shows how toolmaking was the first technology and what it says about the minds that made it.",
+    sources: [{ title: "3.3-million-year-old stone tools from Lomekwi 3 - Nature", url: "https://www.nature.com/articles/nature14464" }],
+  },
+  {
+    n: 18, title: "كان ازاي الإنسان القديم بيعرف الوقت والاتجاه؟", topicEn: "Time and direction", topicAr: "الوقت والاتجاه",
+    summaryAr: "من عضمة ليبومبو اللي بتعد لمحطة نبطة بلايا وستونهنج اللي بتراقب الشمس، لملاحين بولينيزيا اللي عبروا المحيط من غير بوصلة. الحلقة عن ازاي البشر قاسوا الوقت وعرفوا الطريق قبل أي أجهزة.",
+    summaryEn: "From the tally marks of the Lebombo bone to Nabta Playa and Stonehenge tracking the sun, to Polynesian navigators crossing the ocean with no compass. The episode covers how humans measured time and found their way before any instruments.",
+    sources: [
+      { title: "Lebombo bone - Wikipedia", url: "https://en.wikipedia.org/wiki/Lebombo_bone" },
+      { title: "Megaliths and Neolithic astronomy in southern Egypt - Nature", url: "https://www.nature.com/articles/33131" },
+    ],
+  },
+  {
+    n: 19, title: "كان ازاي الإنسان القديم بيحب ويتجوز؟", topicEn: "Love and marriage", topicAr: "الحب والجواز",
+    summaryAr: "الحب مش اختراع حديث: الارتباط الزوجي موجود في أعماق تاريخنا. الحلقة بتحكي إيه اللي يعرفه العلم عن الحب والجواز عند البشر الأوائل، وازاي الشراكة كانت جزء من بقاء النوع.",
+    summaryEn: "Love is no modern invention: pair bonding runs deep in our past. The episode covers what science knows about love and marriage among early humans, and how partnership helped our species survive.",
+    sources: [{ title: "Pair bond - Wikipedia", url: "https://en.wikipedia.org/wiki/Pair_bond" }],
+  },
+  {
+    n: 20, title: "كان ازاي الإنسان القديم بيربّي أولاده؟", topicEn: "Raising children", topicAr: "تربية الأطفال",
+    summaryAr: "تربية طفل بشري محتاجة قرية فعلا: أمهات وأجداد وخالات وأباء. الحلقة عن ازاي البشر الأوائل ربّوا أطفالهم بالتعاون، وليه طفولتنا الطويلة هي سر ذكائنا.",
+    summaryEn: "Raising a human child really took a village: mothers, grandmothers, aunts, and fathers. The episode covers how early humans raised children cooperatively, and why our long childhood is the secret of our intelligence.",
+    sources: [{ title: "Alloparenting - Wikipedia", url: "https://en.wikipedia.org/wiki/Alloparenting" }],
+  },
+  {
+    n: 21, title: "كان ازاي الإنسان القديم بيتقاتل؟", topicEn: "Conflict and war", topicAr: "الصراع والحرب",
+    summaryAr: "الحرب أقدم من الحضارة: مقبرة جبل السهبة من 13 ألف سنة بتحكي عن صراع دموي بين صيادين. الحلقة عن أقدم أدلة العنف الجماعي، وليه البشر اتقاتلوا قبل ما يكون في ممالك أصلا.",
+    summaryEn: "War is older than civilization: the 13,000-year-old Jebel Sahaba cemetery tells of deadly conflict among hunter-gatherers. The episode covers the earliest evidence of group violence and why humans fought before kingdoms existed.",
+    sources: [{ title: "Jebel Sahaba - Wikipedia", url: "https://en.wikipedia.org/wiki/Jebel_Sahaba" }],
+  },
+  {
+    n: 22, title: "كان ازاي الإنسان القديم بيعالج سنانه؟", topicEn: "Teeth and dentistry", topicAr: "علاج الأسنان",
+    summaryAr: "وجع السنان قديم قد الإنسان، والعلاج قديم برضه: حفر للأسنان من آلاف السنين وحشوات بدائية. الحلقة عن أقدم محاولات طب الأسنان وإزاي الناس اتعاملت مع وجع مفيش منه هروب.",
+    summaryEn: "Tooth pain is as old as humanity, and so is treatment: drilled teeth thousands of years old and primitive fillings. The episode covers the earliest dentistry and how people dealt with pain they could not escape.",
+    sources: [{ title: "History of dental treatments - Wikipedia", url: "https://en.wikipedia.org/wiki/History_of_dentistry" }],
+  },
+  {
+    n: 23, title: "كان ازاي الإنسان القديم بيعمل العيش والبيرة؟", topicEn: "Baking and fermenting", topicAr: "الخبز والتخمير",
+    summaryAr: "العيش والبيرة اتولدوا في بلاد الرافدين ومصر القديمة، وممكن يكونوا سبب الزراعة نفسها. الحلقة عن أقدم رغيف وأقدم جعة، وازاي التخمير غيّر أكل البشر للأبد.",
+    summaryEn: "Bread and beer were born in Mesopotamia and ancient Egypt, and they may be the reason farming started at all. The episode covers the oldest loaf and the oldest brew, and how fermentation changed human food forever.",
+    sources: [{ title: "History of bread - Wikipedia", url: "https://en.wikipedia.org/wiki/History_of_bread" }],
+  },
+  {
+    n: 24, title: "كان ازاي الإنسان القديم بيزيّن جسمه؟", topicEn: "Body decoration", topicAr: "زينة الجسم",
+    summaryAr: "من وشم أوتزي رجل الجليد للخرز والأصباغ والحُلي، جسم الإنسان كان أول لوحة فنية. الحلقة عن ازاي البشر زيّنوا أجسامهم وليه: هوية، جمال، طقوس، ومكانة.",
+    summaryEn: "From the tattoos of Ötzi the Iceman to beads, pigments, and jewelry, the human body was the first canvas. The episode covers how people decorated themselves and why: identity, beauty, ritual, and status.",
+    sources: [{ title: "Ötzi - Wikipedia", url: "https://en.wikipedia.org/wiki/%C3%96tzi" }],
+  },
+  {
+    n: 25, title: "كان ازاي الإنسان القديم بيصنع الفخار؟", topicEn: "Pottery", topicAr: "الفخار",
+    summaryAr: "الفخار أقدم من الزراعة: أواني جومون في اليابان من أكتر من 14 ألف سنة. الحلقة عن ازاي الطين ونار بس عملوا أول أوعية في التاريخ، وازاي الفخار غيّر الأكل والتخزين.",
+    summaryEn: "Pottery is older than farming: Japan's Jomon pots are more than 14,000 years old. The episode covers how clay and simple fire made history's first containers, and how pottery changed cooking and storage.",
+    sources: [{ title: "Jōmon pottery - Wikipedia", url: "https://en.wikipedia.org/wiki/J%C5%8Dmon_pottery" }],
+  },
+  {
+    n: 26, title: "كان ازاي الإنسان القديم اكتشف المعادن؟", topicEn: "Discovering metals", topicAr: "اكتشاف المعادن",
+    summaryAr: "من أول قطعة نحاس لعصر البرونز: اكتشاف إن الحجر ممكن يتحول لمعدن غيّر ميزان القوى في العالم. الحلقة عن بدايات التعدين والصهر، وازاي المعادن صنعت أدوات وأسلحة وثروة.",
+    summaryEn: "From the first piece of copper to the Bronze Age: discovering that stone could turn into metal shifted the balance of power. The episode covers the beginnings of mining and smelting, and how metals made tools, weapons, and wealth.",
+    sources: [{ title: "Chalcolithic - Wikipedia", url: "https://en.wikipedia.org/wiki/Copper_Age" }],
+  },
+  {
+    n: 27, title: "كان ازاي الإنسان القديم بيفكر في الموت والمعنى؟", topicEn: "Meaning, death and belief", topicAr: "الموت والمعنى",
+    summaryAr: "في مرحلة ما، البشر بدأوا يسألوا الأسئلة الكبيرة: ليه بنعيش وإيه بعد الموت؟ الحلقة عن أقدم أدلة الإيمان والطقوس، من الدفن المزخرف لأول المعابد، وازاي المعنى بقى جزء من حياتنا.",
+    summaryEn: "At some point, humans began asking the big questions: why do we live and what comes after death? The episode covers the earliest evidence of belief and ritual, from decorated burials to the first temples, and how meaning became part of life.",
+    sources: [{ title: "Paleolithic religion - Wikipedia", url: "https://en.wikipedia.org/wiki/Paleolithic_religion" }],
+  },
+  {
+    n: 28, title: "كان ازاي الإنسان القديم بيحكي الحكايات؟", topicEn: "Storytelling", topicAr: "الحكايات",
+    summaryAr: "قبل الكتابة بعشرات الآلاف من السنين، كانت الحكايات هي مكتبة البشر. الحلقة عن التراث الشفهي: ازاي الأجيال حفظت التاريخ والدروس والخرائط في حكايات بتتحكي حوالين النار.",
+    summaryEn: "Tens of thousands of years before writing, stories were humanity's library. The episode covers oral tradition: how generations preserved history, lessons, and maps in tales told around the fire.",
+    sources: [{ title: "Oral tradition - Wikipedia", url: "https://en.wikipedia.org/wiki/Oral_tradition" }],
+  },
+  {
+    n: 29, title: "كان ازاي الإنسان القديم بيبحر في البحر؟", topicEn: "Sailing the sea", topicAr: "الإبحار",
+    summaryAr: "البحر مشافش حدود قبل الإنسان: من وصول أستراليا بالمراكب لملاحي بولينيزيا اللي قروا النجوم والموج. الحلقة عن أقدم رحلات بحرية في التاريخ وازاي البشر غلبوا المحيط.",
+    summaryEn: "The sea saw no borders before humans: from boats reaching Australia to Polynesian navigators reading stars and waves. The episode covers the oldest sea voyages and how people conquered the ocean.",
+    sources: [{ title: "Polynesian navigation - Wikipedia", url: "https://en.wikipedia.org/wiki/Polynesian_navigation" }],
+  },
+  {
+    n: 30, title: "كان ازاي الإنسان القديم بيعيش في أول مدينة؟", topicEn: "Living in a city", topicAr: "الحياة في أول مدينة",
+    summaryAr: "أوروك في بلاد الرافدين كانت أول مدينة حقيقية: أسواق ومعابد وأسوار وعشرات الآلاف من الناس. الحلقة الختامية عن يوم كامل في أول مدينة في التاريخ، وازاي كل اللي فات قاد للحضارة.",
+    summaryEn: "Uruk in Mesopotamia was the first true city: markets, temples, walls, and tens of thousands of people. The finale spends a full day in history's first city and shows how everything before led to civilization.",
+    sources: [{ title: "Uruk - Wikipedia", url: "https://en.wikipedia.org/wiki/Uruk" }],
+  },
+  {
+    n: 31, title: "كان ازاي الإنسان القديم بيغزل وينسج؟", topicEn: "Spinning and weaving", topicAr: "الغزل والنسيج",
+    summaryAr: "من ألياف الكتان لأول نول: الغزل والنسيج حوّلوا النبات لقماش. الحلقة عن أقدم أدلة المنسوجات، وازاي النسيج بقى واحدة من أهم صناعات العالم القديم.",
+    summaryEn: "From flax fibers to the first loom: spinning and weaving turned plants into cloth. The episode covers the earliest evidence of textiles and how weaving became one of the ancient world's key industries.",
+    sources: [{ title: "History of clothing and textiles - Wikipedia", url: "https://en.wikipedia.org/wiki/History_of_clothing_and_textiles" }],
+  },
+  {
+    n: 32, title: "كان ازاي الإنسان القديم اخترع الفلوس؟", topicEn: "The origin of money", topicAr: "اختراع الفلوس",
+    summaryAr: "من المقايضة للصدف والشيكل للأول عملة معدنية في ليديا. الحلقة عن ازاي البشر اخترعوا حاجة الكل يوافق عليها عشان يشتروا بيها، وازاي الفلوس غيّرت كل حاجة بعدها.",
+    summaryEn: "From barter to shells and the shekel to the first minted coins in Lydia. The episode covers how humans invented something everyone agreed to trade with, and how money changed everything after.",
+    sources: [{ title: "History of money - Wikipedia", url: "https://en.wikipedia.org/wiki/History_of_money" }],
+  },
+  {
+    n: 33, title: "كان ازاي الإنسان القديم بيوصّل للمياه؟", topicEn: "Wells and water", topicAr: "الآبار والمياه",
+    summaryAr: "المياه أول مدينة وأول حضارة: آبار محفورة من 8 آلاف سنة وقنوات القناة تحت الصحراء. الحلقة عن ازاي البشر حفروا وخزنوا ونقلوا المياه، وليه اللي يملك الميه يملك الحياة.",
+    summaryEn: "Water made the first city and the first civilization: wells dug 8,000 years ago and qanat tunnels under the desert. The episode covers how people dug, stored, and moved water, and why whoever held water held life.",
+    sources: [{ title: "Qanat - Wikipedia", url: "https://en.wikipedia.org/wiki/Qanat" }],
+  },
+  {
+    n: 34, title: "كان ازاي الإنسان القديم بيستخرج الملح؟", topicEn: "Salt", topicAr: "الملح",
+    summaryAr: "الملح كان يساوي ذهب: حافظ للأكل، وقود للتجارة، ومرتبات للجنود. الحلقة عن ازاي البشر استخرجوا الملح من البحر والمناجم، وازاي حبة الملح الصغيرة بنت إمبراطوريات.",
+    summaryEn: "Salt was worth gold: it preserved food, fueled trade, and paid soldiers. The episode covers how people harvested salt from sea and mine, and how a tiny grain built empires.",
+    sources: [{ title: "History of salt - Wikipedia", url: "https://en.wikipedia.org/wiki/History_of_salt" }],
+  },
 ];

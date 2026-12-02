@@ -2,7 +2,7 @@
 
 A multilingual digital encyclopedia of human history, built as a static Next.js site.
 
-**Live:** https://abdallah56141654.github.io/history-civilizations/
+**Live:** https://abdallah-t-s.github.io/history-civilizations/
 
 **Languages (12):** English, العربية, 中文, हिन्दी, Español, Français, বাংলা, Português, Русский, Bahasa Indonesia, Deutsch, Italiano.
 

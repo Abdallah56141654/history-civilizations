@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { isLang, type Lang } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { alternatesFor } from "@/lib/site";
@@ -124,8 +125,10 @@ export default async function KanEzay({ params }: P) {
         {kanEzayEpisodes.map((e) => (
           <li key={e.n} className="rounded-md border border-line bg-surface p-4">
             <p className="text-sm text-muted">{e.n} · {lang === "ar" ? e.topicAr : e.topicEn}</p>
-            <a href={e.url} target="_blank" rel="noopener noreferrer" lang="ar" dir="rtl" className="mt-1 block font-display text-lg font-bold hover:text-lapis">{e.title}</a>
-            <a href={e.url} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm text-lapis underline underline-offset-4">{t.watch}</a>
+            <Link href={`/${lang}/kan-ezay/${e.n}/`} lang="ar" dir="rtl" className="mt-1 block font-display text-lg font-bold hover:text-lapis">{e.title}</Link>
+            {e.url ? (
+              <a href={e.url} target="_blank" rel="noopener noreferrer" className="mt-2 inline-block text-sm text-lapis underline underline-offset-4">{t.watch}</a>
+            ) : null}
           </li>
         ))}
       </ul>

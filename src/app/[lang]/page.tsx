@@ -122,6 +122,7 @@ export default async function Home({ params }: P) {
             { key: "arch", href: `/${lang}/archaeology/`, title: dict.arch.title, summary: dict.arch.intro },
             { key: "tech", href: `/${lang}/technology/`, title: dict.tech.title, summary: dict.tech.intro },
             { key: "tree", href: `/${lang}/family-trees/`, title: dict.tree.title, summary: dict.tree.intro },
+            { key: "kan", href: `/${lang}/kan-ezay/`, title: lang === "ar" ? "قناة كان ازاي" : "Kan Ezay channel", summary: lang === "ar" ? "حلقات قصيرة بالمصري عن حياة الإنسان القديم." : "Short Egyptian Arabic episodes on how early humans lived." },
           ]}
         />
       </section>

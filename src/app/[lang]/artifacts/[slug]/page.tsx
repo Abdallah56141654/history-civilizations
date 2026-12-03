@@ -5,7 +5,7 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { artifacts, civsOf, loc, placesOf, sourcesFor } from "@/lib/content";
 import { getArtifact } from "@/data/artifacts";
 import { absoluteUrl } from "@/lib/site";
-import { JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
+import { articleLd, JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
 import { DetailShell, Facts, Lead, LinkGroup, SourcesBlock } from "@/components/Detail";
 
 type P = { params: Promise<{ lang: string; slug: string }> };
@@ -30,6 +30,7 @@ export default async function ArtifactPage({ params }: P) {
   const s = loc(a.summary, lang);
   return (
     <>
+      <JsonLd data={articleLd({ lang, path: `/artifacts/${slug}`, title: a.names[lang], description: loc(a.summary, lang).text })} />
       <JsonLd data={breadcrumbLd([{ name: dict.breadcrumb.home, url: absoluteUrl(lang) }, { name: dict.arch.title, url: absoluteUrl(lang, "/archaeology") }, { name: a.names[lang] }])} />
       <DetailShell
         dict={dict}

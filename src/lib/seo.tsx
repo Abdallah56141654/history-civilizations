@@ -14,6 +14,20 @@ export function detailMetadata(o: { lang: Lang; path: string; title: string; des
   };
 }
 
+
+export function articleLd(o: { lang: Lang; path: string; title: string; description: string }): Record<string, unknown> {
+  const description = o.description.slice(0, 200);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    headline: o.title,
+    description,
+    inLanguage: o.lang,
+    author: { "@type": "Organization", name: "Historica" },
+    mainEntityOfPage: absoluteUrl(o.lang, o.path),
+  };
+}
+
 export function JsonLd({ data }: { data: unknown }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />;
 }

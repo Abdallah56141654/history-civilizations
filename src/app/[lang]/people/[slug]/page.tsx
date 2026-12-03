@@ -4,7 +4,7 @@ import { LANGS, isLang, type Lang } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { articlesAbout, civsOf, eventsAboutPerson, getPerson, loc, people, sourcesFor } from "@/lib/content";
 import { absoluteUrl, formatDate, formatLife } from "@/lib/site";
-import { JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
+import { articleLd, JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
 import { DetailShell, Facts, Lead, LinkGroup, SourcesBlock } from "@/components/Detail";
 
 type P = { params: Promise<{ lang: string; slug: string }> };
@@ -33,6 +33,7 @@ export default async function PersonPage({ params }: P) {
   return (
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@type": "Person", name: p.names[lang], description: s.text, url: absoluteUrl(lang, `/people/${slug}`) }} />
+      <JsonLd data={articleLd({ lang, path: `/people/${slug}`, title: p.names[lang], description: loc(p.summary, lang).text })} />
       <JsonLd data={breadcrumbLd([{ name: dict.breadcrumb.home, url: absoluteUrl(lang) }, { name: dict.pages.people.title, url: absoluteUrl(lang, "/people") }, { name: p.names[lang] }])} />
       <DetailShell
         dict={dict}

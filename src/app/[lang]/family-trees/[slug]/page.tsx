@@ -5,7 +5,7 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { civsOf, loc, paras, sourcesFor, trees } from "@/lib/content";
 import { getTree } from "@/data/trees";
 import { absoluteUrl } from "@/lib/site";
-import { JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
+import { articleLd, JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
 import { DetailShell, Lead, LinkGroup, SourcesBlock } from "@/components/Detail";
 import FamilyTreeView from "@/components/FamilyTreeView";
 
@@ -33,6 +33,7 @@ export default async function TreePage({ params }: P) {
   const notes = paras(t.notes, lang);
   return (
     <>
+      <JsonLd data={articleLd({ lang, path: `/family-trees/${slug}`, title: title.text, description: loc(t.intro, lang).text })} />
       <JsonLd data={breadcrumbLd([{ name: dict.breadcrumb.home, url: absoluteUrl(lang) }, { name: dict.tree.title, url: absoluteUrl(lang, "/family-trees") }, { name: title.text }])} />
       <DetailShell
         dict={dict}

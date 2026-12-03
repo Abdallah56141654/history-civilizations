@@ -5,7 +5,7 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { civilizations, forCiv, loc, sourcesFor } from "@/lib/content";
 import { getCivilization } from "@/data/civilizations";
 import { absoluteUrl, formatDate, formatPeriod } from "@/lib/site";
-import { JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
+import { articleLd, JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
 import { DetailShell, Facts, Lead, LinkGroup, SourcesBlock } from "@/components/Detail";
 
 type P = { params: Promise<{ lang: string; slug: string }> };
@@ -35,6 +35,7 @@ export default async function CivilizationPage({ params }: P) {
 
   return (
     <>
+      <JsonLd data={articleLd({ lang, path: `/civilizations/${slug}`, title: civ.names[lang], description: loc(civ.summary, lang).text })} />
       <JsonLd data={breadcrumbLd([{ name: dict.breadcrumb.home, url: absoluteUrl(lang) }, { name: dict.civ.title, url: absoluteUrl(lang, "/civilizations") }, { name: civ.names[lang] }])} />
       <DetailShell
         dict={dict}

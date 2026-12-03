@@ -5,7 +5,7 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { articlesAbout, civsOf, loc, mysteries, paras, peopleOf, placesOf, sourcesFor } from "@/lib/content";
 import { getMystery } from "@/data/mysteries";
 import { absoluteUrl } from "@/lib/site";
-import { JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
+import { articleLd, JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
 import type { MysterySection } from "@/lib/types";
 import { DetailShell, Lead, LinkGroup, SourcesBlock } from "@/components/Detail";
 
@@ -35,6 +35,7 @@ export default async function MysteryPage({ params }: P) {
 
   return (
     <>
+      <JsonLd data={articleLd({ lang, path: `/mysteries/${slug}`, title: m.names[lang], description: loc(m.summary, lang).text })} />
       <JsonLd data={breadcrumbLd([{ name: dict.breadcrumb.home, url: absoluteUrl(lang) }, { name: dict.mys.title, url: absoluteUrl(lang, "/mysteries") }, { name: m.names[lang] }])} />
       <DetailShell
         dict={dict}

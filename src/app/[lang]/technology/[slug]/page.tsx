@@ -5,7 +5,7 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { civsOf, loc, sourcesFor, technologies } from "@/lib/content";
 import { getTechnology } from "@/data/technologies";
 import { absoluteUrl } from "@/lib/site";
-import { JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
+import { articleLd, JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
 import { DetailShell, Facts, Lead, LinkGroup, SourcesBlock } from "@/components/Detail";
 
 type P = { params: Promise<{ lang: string; slug: string }> };
@@ -30,6 +30,7 @@ export default async function TechnologyDetail({ params }: P) {
   const s = loc(t.summary, lang);
   return (
     <>
+      <JsonLd data={articleLd({ lang, path: `/technology/${slug}`, title: t.names[lang], description: loc(t.summary, lang).text })} />
       <JsonLd data={breadcrumbLd([{ name: dict.breadcrumb.home, url: absoluteUrl(lang) }, { name: dict.tech.title, url: absoluteUrl(lang, "/technology") }, { name: t.names[lang] }])} />
       <DetailShell
         dict={dict}

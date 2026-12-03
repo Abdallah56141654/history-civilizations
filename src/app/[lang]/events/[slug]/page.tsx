@@ -4,7 +4,7 @@ import { LANGS, isLang, type Lang } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { articlesAbout, civsOf, events, getEvent, loc, peopleOf, placesOf, sourcesFor } from "@/lib/content";
 import { absoluteUrl, formatDate } from "@/lib/site";
-import { JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
+import { articleLd, JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
 import { DetailShell, Facts, Lead, LinkGroup, SourcesBlock } from "@/components/Detail";
 
 type P = { params: Promise<{ lang: string; slug: string }> };
@@ -31,6 +31,7 @@ export default async function EventPage({ params }: P) {
 
   return (
     <>
+      <JsonLd data={articleLd({ lang, path: `/events/${slug}`, title: e.names[lang], description: loc(e.summary, lang).text })} />
       <JsonLd data={breadcrumbLd([{ name: dict.breadcrumb.home, url: absoluteUrl(lang) }, { name: dict.pages.events.title, url: absoluteUrl(lang, "/events") }, { name: e.names[lang] }])} />
       <DetailShell
         dict={dict}

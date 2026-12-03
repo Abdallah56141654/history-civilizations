@@ -4,7 +4,7 @@ import { LANGS, isLang, type Lang } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { articlesAbout, civsOf, eventsAtPlace, getPlace, loc, places, sourcesFor } from "@/lib/content";
 import { absoluteUrl, formatDate } from "@/lib/site";
-import { JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
+import { articleLd, JsonLd, breadcrumbLd, detailMetadata } from "@/lib/seo";
 import { DetailShell, Facts, Lead, LinkGroup, SourcesBlock } from "@/components/Detail";
 
 type P = { params: Promise<{ lang: string; slug: string }> };
@@ -33,6 +33,7 @@ export default async function PlacePage({ params }: P) {
   return (
     <>
       <JsonLd data={{ "@context": "https://schema.org", "@type": "Place", name: p.names[lang], description: s.text, geo: { "@type": "GeoCoordinates", latitude: p.lat, longitude: p.lng } }} />
+      <JsonLd data={articleLd({ lang, path: `/places/${slug}`, title: p.names[lang], description: loc(p.summary, lang).text })} />
       <JsonLd data={breadcrumbLd([{ name: dict.breadcrumb.home, url: absoluteUrl(lang) }, { name: dict.pages.places.title, url: absoluteUrl(lang, "/places") }, { name: p.names[lang] }])} />
       <DetailShell
         dict={dict}

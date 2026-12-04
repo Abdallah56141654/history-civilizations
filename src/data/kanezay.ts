@@ -12,6 +12,7 @@ export type KanEzayEpisode = {
   summaryAr: string;
   summaryEn: string;
   sources: KanEzaySource[];
+  chapters?: [string, string][];
 };
 
 export const kanEzayEpisodes: KanEzayEpisode[] = [
@@ -103,12 +104,32 @@ export const kanEzayEpisodes: KanEzayEpisode[] = [
     ],
   },
   {
-    n: 15, title: "كان ازاي الإنسان القديم بيلعب؟", topicEn: "Play and games", topicAr: "اللعب",
-    summaryAr: "اللعب أقدم بكتير من المدن: مزمار من عظم من 40 ألف سنة، طبول، رقص، وألعاب زي لعبة أور الملكية والسينيت. الحلقة بتحكي ازاي الإنسان القديم كان بيتسلّى وليه اللعب جزء من إنسانيتنا.",
-    summaryEn: "Play is far older than cities: a 40,000-year-old bone flute, drums, dance, and board games like the Royal Game of Ur and senet. The episode shows how early humans had fun and why play is part of being human.",
+    n: 15, title: "كان ازاي بيحفر البير؟", topicEn: "Digging wells", topicAr: "حفر البير", url: "https://youtu.be/i_x45pvqBWQ",
+    summaryAr: "الميّة أصل الحياة، والإنسان من أول يوم بيدوّر عليها. من أولاد سيدنا آدم عليه السلام اللي سكنوا جنب الأنهار والعيون، لحد الناس اللي حفروا الأرض بإيديهم عشان يلاقوا الميّة. الحلقة دي عن البير: إزاي اتحفر واتبنى، وقصصه في زمزم ومدين وحكاية سيدنا يوسف، والشادوف والساقية في مصر، وبير يوسف في قلعة صلاح الدين، وبير رومة، والأسبلة.",
+    summaryEn: "Water is the source of life, and humans have searched for it from the very first day. From the children of Prophet Adam, peace be upon him, who settled beside rivers and springs, to the people who dug the earth with their own hands to find water. The episode covers how a well is dug and lined, the stories of Zamzam and Midian and the story of Prophet Yusuf, the shaduf and the saqiya in Egypt, Joseph's Well in the Cairo Citadel, the well of Rumah, and the public water fountains (asbila).",
+    chapters: [
+      ["0:00", "كان ازاي بيحفر البير؟"],
+      ["0:37", "الميّة أصل الحياة"],
+      ["1:11", "الميّة تحت الأرض"],
+      ["1:38", "إزاي عرفوا مكان الميّة"],
+      ["2:09", "حفر البير"],
+      ["2:48", "بطانة البير وغطاه"],
+      ["3:15", "بير زمزم"],
+      ["3:47", "بير مدين"],
+      ["4:23", "قصة يوسف والجب"],
+      ["4:52", "الشادوف"],
+      ["5:22", "الساقية"],
+      ["5:48", "الواحات والقنوات"],
+      ["6:14", "بير يوسف في قلعة صلاح الدين"],
+      ["6:42", "كرم السقاية"],
+      ["7:05", "سقي الماء صدقة"],
+      ["7:29", "بير رومة"],
+      ["7:57", "الأسبلة"],
+    ],
     sources: [
-      { title: "New flutes document the earliest musical tradition - Nature", url: "https://www.nature.com/articles/nature08169" },
-      { title: "Top 10 historical board games - British Museum", url: "https://www.britishmuseum.org/blog/top-10-historical-board-games" },
+      { title: "بئر يوسف، قلعة القاهرة - وزارة السياحة والآثار المصرية", url: "https://egymonuments.gov.eg/en/monuments/josephs-well/" },
+      { title: "Cairo Citadel - Wikipedia", url: "https://en.wikipedia.org/wiki/Cairo_Citadel" },
+      { title: "شراء عثمان بن عفان لبئر رومة - عمدة القاري (إسلام ويب)", url: "https://www.islamweb.net/ar/library/content/303/9760/" },
     ],
   },
   {

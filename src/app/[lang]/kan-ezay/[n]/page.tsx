@@ -68,6 +68,16 @@ export default async function KanEzayEpisode({ params }: P) {
         </p>
         <h2 className="mt-8 font-display text-xl font-bold">{t.summary}</h2>
         <p className="prose-text mt-3">{summary}</p>
+        {ep.chapters ? (
+          <>
+            <h2 className="mt-8 font-display text-xl font-bold">{lang === "ar" ? "محتوى الحلقة" : "Chapters"}</h2>
+            <ol lang="ar" dir="rtl" className="mt-3 space-y-1">
+              {ep.chapters.map(([time, label]) => (
+                <li key={time}><span className="text-muted" dir="ltr">{time}</span> {label}</li>
+              ))}
+            </ol>
+          </>
+        ) : null}
         <h2 className="mt-8 font-display text-xl font-bold">{t.sources}</h2>
         <ul className="mt-3 list-disc space-y-1 ps-6">
           {ep.sources.map((s) => (

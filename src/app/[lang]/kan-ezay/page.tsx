@@ -4,7 +4,7 @@ import { isLang, type Lang } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { alternatesFor } from "@/lib/site";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import { KAN_EZAY_CHANNEL, KAN_EZAY_SUBSCRIBE, kanEzayEpisodes } from "@/data/kanezay";
+import { KAN_EZAY_CHANNEL, KAN_EZAY_SUBSCRIBE, kanEzayPublished } from "@/data/kanezay";
 
 type P = { params: Promise<{ lang: string }> };
 
@@ -122,7 +122,7 @@ export default async function KanEzay({ params }: P) {
       </p>
       <h2 className="mt-10 font-display text-2xl font-bold">{t.eps}</h2>
       <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-        {kanEzayEpisodes.map((e) => (
+        {kanEzayPublished.map((e) => (
           <li key={e.n} className="rounded-md border border-line bg-surface p-4">
             <p className="text-sm text-muted">{e.n} · {lang === "ar" ? e.topicAr : e.topicEn}</p>
             <Link href={`/${lang}/kan-ezay/${e.n}/`} lang="ar" dir="rtl" className="mt-1 block font-display text-lg font-bold hover:text-lapis">{e.title}</Link>

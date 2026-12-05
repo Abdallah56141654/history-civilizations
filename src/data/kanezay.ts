@@ -273,3 +273,6 @@ export const kanEzayEpisodes: KanEzayEpisode[] = [
     sources: [{ title: "History of salt - Wikipedia", url: "https://en.wikipedia.org/wiki/History_of_salt" }],
   },
 ];
+
+// Only episodes that have a published video URL appear on the site.
+export const kanEzayPublished = kanEzayEpisodes.filter((e) => Boolean(e.url));

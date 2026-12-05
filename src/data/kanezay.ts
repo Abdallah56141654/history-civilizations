@@ -63,8 +63,8 @@ export const kanEzayEpisodes: KanEzayEpisode[] = [
   },
   {
     n: 5, title: "كان ازاي بيرسم على حيطة الكهف؟", topicEn: "Cave art", topicAr: "رسم الكهوف", url: "https://youtu.be/MI63OZCTHtM",
-    summaryAr: "في عمايق الكهوف، من أكتر من 30 ألف سنة، ناس رسمت حيوانات وأيادي بالألوان. الحلقة بتنزل للكهف: إيه اللي رسمه، وإزاي رسمه في الضلمة، وليه ممكن يكون رسم أصلا.",
-    summaryEn: "Deep inside caves, more than 30,000 years ago, people painted animals and hands. The episode goes underground: what they painted, how they worked in the dark, and why they may have painted at all.",
+    summaryAr: "في عمايق الكهوف، ناس رسمت حيوانات وأيادي بالألوان. الحلقة بتنزل للكهف: إيه اللي رسمه، وإزاي رسمه في الضلمة، وليه ممكن يكون رسم أصلا.",
+    summaryEn: "Deep inside caves, people painted animals and hands. The episode goes underground: what they painted, how they worked in the dark, and why they may have painted at all.",
     sources: [
       { title: "فن الكهوف في سولاويسي، إندونيسيا - Aubert et al., Nature 2019", url: "https://www.nature.com/articles/s41586-019-1806-y" },
       { title: "أقدم فن كهوف معروف في سولاويسي - Brumm et al., Science Advances 2021", url: "https://www.science.org/doi/full/10.1126/sciadv.abd4648" },
@@ -126,8 +126,8 @@ export const kanEzayEpisodes: KanEzayEpisode[] = [
   },
   {
     n: 11, title: "كان ازاي بيربّي كلب؟", topicEn: "Dog domestication", topicAr: "تدجين الكلب", url: "https://youtu.be/ZlXZT1wME2Q",
-    summaryAr: "الكلب أول صاحب للإنسان من قبل الزراعة نفسها. الحلقة بتحكي ازاي الذئاب قربت من مخيمات البشر، وازاي الصداقة دي بدأت، وإزاي الكلب ساعد في الصيد والحراسة من أكتر من 15 ألف سنة.",
-    summaryEn: "The dog was humanity's first friend, before farming itself. The episode tells how wolves approached human camps, how the partnership began, and how dogs helped hunt and guard more than 15,000 years ago.",
+    summaryAr: "الكلب أول صاحب للإنسان من قبل الزراعة نفسها. الحلقة بتحكي ازاي الذئاب قربت من مخيمات البشر، وازاي الصداقة دي بدأت، وإزاي الكلب ساعد في الصيد والحراسة.",
+    summaryEn: "The dog was humanity's first friend, before farming itself. The episode tells how wolves approached human camps, how the partnership began, and how dogs helped hunt and guard.",
     sources: [
       { title: "أصول الكلاب القديمة وأثرها الجيني - Science 2020", url: "https://www.science.org/doi/10.1126/science.aba9572" },
       { title: "أدلة على أصلين منفصلين للكلاب المستأنسة - Science 2016", url: "https://www.science.org/doi/10.1126/science.aaf3161" },

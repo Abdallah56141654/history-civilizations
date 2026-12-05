@@ -4,14 +4,14 @@ import { notFound } from "next/navigation";
 import { LANGS, isLang, type Lang } from "@/i18n/config";
 import { getDictionary } from "@/i18n/get-dictionary";
 import Breadcrumbs from "@/components/Breadcrumbs";
-import { KAN_EZAY_CHANNEL, KAN_EZAY_SUBSCRIBE, kanEzayEpisodes } from "@/data/kanezay";
+import { KAN_EZAY_CHANNEL, KAN_EZAY_SUBSCRIBE, kanEzayEpisodes, kanEzayPublished } from "@/data/kanezay";
 import { detailMetadata } from "@/lib/seo";
 
 type P = { params: Promise<{ lang: string; n: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
-  return LANGS.flatMap((lang) => kanEzayEpisodes.map((e) => ({ lang, n: String(e.n) })));
+  return LANGS.flatMap((lang) => kanEzayPublished.map((e) => ({ lang, n: String(e.n) })));
 }
 
 type Strings = { watch: string; sub: string; visit: string; sources: string; next: string; prev: string; all: string; soon: string; summary: string; section: string };
@@ -34,7 +34,7 @@ const T: Record<string, Strings> = {
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const { lang, n } = await params;
   const ep = kanEzayEpisodes.find((e) => e.n === Number(n));
-  if (!ep || !isLang(lang)) return {};
+  if (!ep || !ep.url || !isLang(lang)) return {};
   const t = T[lang] ?? T.en;
   const description = lang === "ar" ? ep.summaryAr : ep.summaryEn;
   return detailMetadata({ lang, path: `/kan-ezay/${ep.n}`, title: `${ep.title} | ${t.section}`, description, draft: false });
@@ -44,13 +44,13 @@ export default async function KanEzayEpisode({ params }: P) {
   const { lang: raw, n } = await params;
   if (!isLang(raw)) notFound();
   const ep = kanEzayEpisodes.find((e) => e.n === Number(n));
-  if (!ep) notFound();
+  if (!ep || !ep.url) notFound();
   const lang: Lang = raw;
   const dict = getDictionary(lang);
   const t = T[lang] ?? T.en;
   const summary = lang === "ar" ? ep.summaryAr : ep.summaryEn;
-  const prev = kanEzayEpisodes.find((e) => e.n === ep.n - 1);
-  const next = kanEzayEpisodes.find((e) => e.n === ep.n + 1);
+  const prev = [...kanEzayPublished].reverse().find((e) => e.n < ep.n);
+  const next = kanEzayPublished.find((e) => e.n > ep.n);
   return (
     <>
       <Breadcrumbs label={dict.breadcrumb.label} items={[{ label: dict.breadcrumb.home, href: `/${lang}/` }, { label: t.section, href: `/${lang}/kan-ezay/` }, { label: `${ep.n}. ${lang === "ar" ? ep.topicAr : ep.topicEn}` }]} />
